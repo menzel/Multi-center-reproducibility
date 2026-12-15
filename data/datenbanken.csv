@@ -1,0 +1,26 @@
+Standort,DB
+1,Cancer Gene Census Genomenon CKB CIVIC gnomAD ClinVar ClinPred dbSNP FATHMM PolyPhen REVEL CADD CancerHotspots
+3,"ClinVar, Oncokb gnomAD "
+4,"SNP Database (dbSNP)     1000 Genome Project     Exome Aggregation Consortium (ExAC, exac.broadinstitute.org)     Exome Sequencing Project (ESP6500)     gnomAD (WGS and WES)     COSMIC (https://cancer.sanger.ac.uk/cosmic) – Catalogue of Somatic Mutation in Cancer     ClinVar (https://www.ncbi.nlm.nih.gov/clinvar/)     cBioPortal (https://www.cbioportal.org/)     OncoKB (https://www.oncokb.org/)     Varsome (https://www.varsome.com/)     MyCancerGenome (https://www.mycancergenome.org/)     JAX-CKB (https://ckbhome.jax.org/gene/grid)     Franklin (Qiagen) (https://franklin.genoox.com/clinical-db/home)      CIVIC (https://civicdb.org/home) – Clinical Interpretation of Variants in Cancer     Ensembl: VEP (Variant Effect Predictor) (https://www.ensembl.org/Homo_sapiens/Tools/VEP)     Ensembl (https://www.ensembl.org/index.html)      Ensembl (https://www.ensembl.org/index.html)     Mutalyzer (https://mutalyzer.nl/)     dbNSFP (SIFT (Sorting Intolerant From Tolerant), PolyPhen (Polymorphism Phenotyping), Mutation Taster, Mutation Assessor, FATHMM (Functional Analysis Through Hidden Markov Models), GERP (Genomic Evolutionary Rate Profiling),LRT, PROVEAN, VEST3, MetaSVM and MetaLR, M-CAP, REVEL_score, CADD_pred)  "
+5,"ClinVar, Varsome, OncoKB"
+6,"ClinVar, OncoKB, CGI"
+7,VICC: gnomAD CancerHotspots COSMIC
+8,"N/A"
+9,"Franklin, ClinVar, COSMIC, CancerHotspots"
+10,"Varsome, ClinVar, OncoKB, OncoKDM"
+11,"ClinVar, cBioPortal"
+12,"ClinVar, OnkoKB, BRCA Exchange"
+13,"N/A"
+14,"N/A"
+15,"N/A"
+16,"ClinVar, gnomAD, OncoKB, TP53DB, BRCA Exchange, COSMIC, Alamut,OMIM"
+17,OncoKB
+18,"QCII, ClinVar, COSMIC, HGMD"
+19,ClinVar
+20,"ClinVar, OncoKB"
+21,"Franklin, Decipher, gnomAD, spliceAI, ClinVar"
+22,"COSMIC, gnomAD, ClinVar, CancerHotspots, NCG,PhyloP, CADD, REVEL, AlphaMissense
+23,"COSMIC, VarSome, ClinVar und MTB Portal, OncoVi, VICC?"
+24,"JAX-CKB, Franklin, Varsome, ClinVar, OnkoKB, BRCA Exchange, MaxEntScan."
+25,OncoKB  JAX-CKB  GeneBe  ClinVar  USCS common SNPs  Varsome  Muripedia
+26,Varsome  OncoKB  JAX-CKB  ClinVar dbSNP LOVD3  COSMIC Muripedia

@@ -1,0 +1,728 @@
+Standort,Sample,Chr,Start,Ende,Ref,Alt,Gen,Aminosaeure,cDNA,Mean VAF,Found with ICA,Fehlgrund,Anmerkungen 1,hg38,Anmerkungen 2,key
+1,1_FF,chr17,33680410,33680410,C,T,SLFN11,p.Glu623Lys,c.1867G>A,64.75,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,LowEVS und nur in Strelka,1_FF:chr17:33680410:T
+1,2_FF,chr1,40363301,40363301,C,A,MYCL,p.Val310Leu,c.928G>T,31.3,True,Filter Position (Intron/Genliste/Transkript),,,Genname MYCL1 gecalled,2_FF:chr1:40363301:A
+1,3_FF,chr5,131915661,131915661,C,T,RAD50,p.Ala220Val,c.659C>T,9.35294117647059,False,Not called,,,"kein call, vgl. ICA",3_FF:chr5:131915661:T
+1,3_FF,chrX,11157535,11157535,C,G,ARHGAP6,p.D791E,c.C2373G,40.8,True,Populationsfrequenz,,,Gnomad von 0.156,3_FF:chrX:11157535:G
+1,3_FF,chrX,39911657,39911657,C,A,BCOR,,c.4977-4G>T,45.6,True,Populationsfrequenz,,,Gnomad von 0.137,3_FF:chrX:39911657:A
+1,4_FF,chr11,94203750,94203750,C,T,MRE11,p.His302Tyr,c.904C>T,33.7058823529412,True,Filter Position (Intron/Genliste/Transkript),,,Genname MRE11A gecalled,4_FF:chr11:94203750:T
+1,4_FF,chr12,498126,498126,C,G,KDM5A,p.Glu44Asp,c.132G>C,5,False,Not called,,,"kein call, vgl. ICA",4_FF:chr12:498126:G
+1,4_FF,chr17,37686940,37686940,C,G,CDK12,p.Val1282Leu,c.3844G>C,3.85714285714286,False,Not called,,,"kein call, vgl. ICA",4_FF:chr17:37686940:G
+1,4_FF,chr7,140500256,140500256,C,T,BRAF,p.Glu296Lys,c.886G>A,5.58333333333333,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,"Allelfrequenz 3,49%",4_FF:chr7:140500256:T
+1,5_FF,chr1,120539955,120539955,C,A,NOTCH2,p.Gly139Val,c.416G>T,9.5,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,LowEVS und nur in Strelka,5_FF:chr1:120539955:A
+1,5_FF,chr12,56349963,56349963,C,G,PMEL,p.Arg465Ser,c.1395G>C,6.41666666666667,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,"Allelfrequenz 2,7%",5_FF:chr12:56349963:G
+1,5_FF,chr19,55295140,55295140,T,A,KIR2DL1,p.Cys308Ser,c.922T>A,33,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,LowEVS und nur in Strelka,5_FF:chr19:55295140:A
+1,5_FF,chr3,47164187,47164187,C,G,SETD2,p.Asp647His,c.1939G>C,5.92307692307692,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,LowEVS und nur in Strelka,5_FF:chr3:47164187:G
+1,5_FFPE,chr15,45007841,45007850,TGAGTATGCC,-,B2M,p.D96fs,c.288_297del,11.2222222222222,False,Not called,,,"kein call, vgl. ICA",5_FFPE:chr15:45007841:-
+1,5_FFPE,chr19,55295140,55295140,T,A,KIR2DL1,p.Gln520Lys,c.922T>A,37.6666666666667,False,Not called,,,"kein call, vgl. ICA",5_FFPE:chr19:55295140:A
+1,5_FFPE,chr9,80537112,80537112,T,A,GNAQ,p.T96S,c.286A>T,12.4,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,normal_artifact;strand_bias und nur Mutect,5_FFPE:chr9:80537112:A
+1,6_FF,chr1,27683952,27683952,T,C,MAP3K6,p.Leu1066Pro,c.3197T>C,6.6,False,Not called,,,"kein call, vgl. ICA",6_FF:chr1:27683952:C
+1,6_FF,chr12,18435368,18435368,T,A,PIK3C2G,p.Gln118Leu,c.353A>T,18,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,clustered events in Mutect und LowEVS in Strelka,6_FF:chr12:18435368:A
+1,6_FF,chr12,21628407,21628407,C,T,RECQL,p.Arg404His,c.1211G>A,3.28571428571429,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,"Allelfrequenz 2,83%",6_FF:chr12:21628407:T
+1,6_FF,chr12,49445085,49445085,C,A,KMT2D,p.Gly794Val,c.2381G>T,9.875,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,"Allelfrequenz 3,38%",6_FF:chr12:49445085:A
+1,6_FF,chr13,32906619,32906618,A,-,BRCA2,p.Ala336GlnfsTer13,c.1005del,8.8125,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,weak_evidence und nur in Mutect,6_FF:chr13:32906619:-
+1,6_FF,chr7,77256129,77256131,-,TA,PTPN12,p.Thr379IlefsTer49,c.1134_1135dup,19.3846153846154,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,clustered_events;haplotype und nur in Mutect,6_FF:chr7:77256129:TA
+1,6_FF,chr7,151855941,151855942,CC,-,KMT2C,,c.11670+6_11670+7del,6.64285714285714,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,LowEVS in Strelka,6_FF:chr7:151855941:-
+1,6_FF,chrX,14882933,14882933,T,C,FANCB,p.Ser234Gly,c.700A>G,6,False,Not called,,,"kein call, vgl. ICA",6_FF:chrX:14882933:C
+1,6_FFPE,chr7,77256129,77256131,-,TA,PTPN12,p.Thr379IlefsTer49,c.1134_1135dup,17.6,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,clustered_events;haplotype und nur in Mutect,6_FFPE:chr7:77256129:TA
+1,6_FFPE,chr7,77256138,77256138,C,A,PTPN12,p.Trp381Leu,c.1142G>T,17.8461538461538,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,clustered_events;haplotype und nur in Mutect,6_FFPE:chr7:77256138:A
+1,6_FFPE,chr7,151855941,151855942,CC,-,KMT2C,,c.11670+6_11670+7del,7.7,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,LowEVS in Strelka,6_FFPE:chr7:151855941:-
+1,6_FFPE,chr7,151855945,151855980,CACCTGTTTCAAGTGGGTAAACGTGTCAGTGCTAGA,-,KMT2C,,c.11638_11670+3del,10.1666666666667,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,LowEVS in Strelka,6_FFPE:chr7:151855945:-
+3,2_FF,chr1,27692974,27692974,T,A,MAP3K6,p.Cys39Ser,c.115T>A,29.7333333333333,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,mutect2 labelt als normal_artifact ,2_FF:chr1:27692974:A
+3,2_FF,chr1,243809222,243809222,T,G,AKT3,p.Asp134Glu,c.402T>G,30.6666666666667,True,Not called,,,"in bam: total count:47;  62%A, 18%C; nicht gecallt durch mutect2",2_FF:chr1:243809222:G
+3,3_FF,chr5,131915661,131915661,C,T,RAD50,p.Ala220Val,c.659C>T,9.35294117647059,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,mutect2 labelt als orientation ,3_FF:chr5:131915661:T
+3,3_FF,chrX,11157535,11157535,C,G,ARHGAP6,p.D791E,c.C2373G,40.8,True,Populationsfrequenz,,,Populationsfrequenzvariante; Variante in bam aber nicht gecallt durch mutect2,3_FF:chrX:11157535:G
+3,3_FF,chrX,39911657,39911657,C,A,BCOR,,c.4977-4G>T,45.6,True,Populationsfrequenz,,,Populationsfrequenzvariante; Variante in bam aber nicht gecallt durch mutect2,3_FF:chrX:39911657:A
+3,4_FF,chr10,50678650,50678650,T,A,ERCC6,p.E1119V,c.A3356T,35.7142857142857,True,Andere Alteration,,,"Dinukleotid: Die ERCC6 Variante wurde  mit der ERCC6 Variante in Zeile 8  als ERCC6 c.3355_3356delinsCT,  p.Glu1119Leu gecallt (VAF 38,9)",4_FF:chr10:50678650:A
+3,4_FF,chr10,50678651,50678651,C,G,ERCC6,p.E1119Q,c.G3355C,36.1666666666667,True,Andere Alteration,,,"Dinukleotid: Die ERCC6 Variante wurde  mit der ERCC6 Variante in Zeile 7  als ERCC6 c.3355_3356delinsCT,  p.Glu1119Leu gecallt (VAF 38,9)",4_FF:chr10:50678651:G
+3,4_FF,chr12,498126,498126,C,G,KDM5A,p.Glu44Asp,c.132G>C,5,False,Not called,,,"in bam: total count: 115;  98%C, 2 %G; nicht gecallt durch mutect2",4_FF:chr12:498126:G
+3,4_FF,chr17,37686940,37686940,C,G,CDK12,p.Val1282Leu,c.3844G>C,3.85714285714286,False,Filter calling (VAF / DP / AD / Quality / not PASS),,,Variante im Callset mit 3.9% unter 5% AF; Filterkriterium >= 5 %,4_FF:chr17:37686940:G
+3,4_FF,chr17,59937204,59937205,-,T,BRIP1,p.Ser53LysfsTer16,c.157dup,65.8421052631579,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,mutect2 labelt als  clustered_events,4_FF:chr17:59937204:T
+3,4_FF,chr17,59937255,59937255,T,G,BRIP1,p.Leu36Ter,c.107T>G,66.8421052631579,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,mutect2 labelt als  clustered_events,4_FF:chr17:59937255:G
+3,5_FF,chr19,55253705,55253705,C,T,KIR2DL3,p.Pro117Leu,c.350C>T,31.8235294117647,True,Not called,,,"in bam: total count: 12; 58%C, 42%T; nicht gecallt durch mutect2",5_FF:chr19:55253705:T
+3,5_FF,chr19,55295140,55295140,T,A,KIR2DL1,p.Cys308Ser,c.922T>A,33,False,Not called,,,in bam: total count: 4; 100%T; nicht gecallt durch mutect2,5_FF:chr19:55295140:A
+3,5_FF,chr6,117609963,117609963,C,A,ROS1,p.E2246X,c.G6736T,6.22222222222222,False,Filter calling (VAF / DP / AD / Quality / not PASS),,,Variante im Callset mit 3% unter 5% AF; Filterkriterium >= 5 %,5_FF:chr6:117609963:A
+3,5_FF,chr8,95158195,95158196,C,T,CDH17,p.Gly710Arg,c.2128G>A,5.2,False,Filter calling (VAF / DP / AD / Quality / not PASS),,,Variante im Callset mit 3.4% unter 5% AF; Filterkriterium >= 5 %,5_FF:chr8:95158195:T
+3,5_FFPE,chr1,158590216,158590216,G,-,SPTA1,p.A2054fs,c.6161delC,14.9090909090909,False,Not called,,,in bam: total count: 222 an Startposition; DEL 26; nicht gecallt durch mutect2,5_FFPE:chr1:158590216:-
+3,5_FFPE,chr12,69210726,69210736,GTAATTCTTCA,-,MDM2,,c.308+3_308+13del,9.66666666666667,False,Not called,,,in bam: total count: 185 an Startposition; DEL 11; nicht gecallt durch mutect2,5_FFPE:chr12:69210726:-
+3,5_FFPE,chr15,45007841,45007850,TGAGTATGCC,-,B2M,p.D96fs,c.288_297del,11.2222222222222,False,Not called,,,in bam: total count: 106 an Startposition: DEL 8; nicht gecallt durch mutect2,5_FFPE:chr15:45007841:-
+3,5_FFPE,chr19,55253705,55253705,C,T,KIR2DL3,p.P117L,c.C350T,43.7272727272727,True,Not called,,,in bam: total count: 4; 50%C; 50%T; nicht gecallt durch mutect2,5_FFPE:chr19:55253705:T
+3,5_FFPE,chr19,55295140,55295140,T,A,KIR2DL1,p.Gln520Lys,c.922T>A,37.6666666666667,False,Not called,,,in bam: total count: 4; 100%T; nicht gecallt durch mutect2,5_FFPE:chr19:55295140:A
+3,5_FFPE,chr5,149514514,149514514,C,T,PDGFRB,p.E144K,c.G430A,7.66666666666667,False,Filter calling (VAF / DP / AD / Quality / not PASS),,,Variante im Callset mit 4.6% unter 5% AF; Filterkriterium >= 5 %,5_FFPE:chr5:149514514:T
+3,5_FFPE,chr9,37015062,37015061,GATCTCCCAGGCAAACATGGTGG,-,PAX5,p.Pro107GlnfsTer11,c.320_342del,13,False,Not called,,,in bam: total count: 267 an Startposition; DEL 18; nicht gecallt durch mutect2,5_FFPE:chr9:37015062:-
+3,5_FFPE,chr9,80537112,80537112,T,A,GNAQ,p.T96S,c.286A>T,12.4,False,Not called,,,"in bam: total count: 182; 87%T, 13%A; nicht gecallt durch mutect2",5_FFPE:chr9:80537112:A
+3,6_FF,chr12,21628407,21628407,C,T,RECQL,p.Arg404His,c.1211G>A,3.28571428571429,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,mutect2 labelt als normal_artifact,6_FF:chr12:21628407:T
+3,6_FF,chr7,151855945,151855980,CACCTGTTTCAAGTGGGTAAACGTGTCAGTGCTAGA,-,KMT2C,,c.11638_11670+3del,8.55555555555556,False,Andere Alteration,,,andere Position in bam: Start: 151855942; Ende: 151855979 oder Remap issue; total count: 104 an Startposition; DEL 3; nicht gecallt durch mutect2,6_FF:chr7:151855945:-
+3,6_FF,chr7,77256129,77256131,-,TA,PTPN12,p.Thr379IlefsTer49,c.1134_1135dup,19.3846153846154,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,mutect2 labelt als clustered_events,6_FF:chr7:77256129:TA
+3,6_FF,chr7,77256132,77256132,C,G,PTPN12,p.Thr379Ser,c.1136C>G,19,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,mutect2 labelt als clustered_events,6_FF:chr7:77256132:G
+3,6_FF,chr7,77256138,77256138,C,A,PTPN12,p.Trp381Leu,c.1142G>T,19.2666666666667,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,mutect2 labelt als clustered_events,6_FF:chr7:77256138:A
+3,6_FF,chr7,77256281,77256280,AAATTGGAACG,-,PTPN12,p.Leu430PhefsTer4,c.1290_1300del,8.58823529411765,False,Not called,,,in bam: total count: 86 an Startposition; DEL 11; nicht gecallt durch mutect2,6_FF:chr7:77256281:-
+3,6_FFPE,chr7,151855945,151855980,CACCTGTTTCAAGTGGGTAAACGTGTCAGTGCTAGA,-,KMT2C,,c.11638_11670+3del,10.1666666666667,False,Andere Alteration,,,andere Position in bam: Start: 151855942; Ende: 151855979 oder Remap issue; total count: 178 an Startposition; DEL 6; nicht gecallt durch mutect2,6_FFPE:chr7:151855945:-
+3,6_FFPE,chr7,77256129,77256131,-,TA,PTPN12,p.Thr379IlefsTer49,c.1134_1135dup,17.6,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,mutect2 labelt als clustered_events,6_FFPE:chr7:77256129:TA
+3,6_FFPE,chr7,77256132,77256132,C,G,PTPN12,p.Thr379Ser,c.1136C>G,17.5454545454545,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,mutect2 labelt als clustered_events,6_FFPE:chr7:77256132:G
+3,6_FFPE,chr7,77256138,77256138,C,A,PTPN12,p.Trp381Leu,c.1142G>T,17.8461538461538,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,mutect2 labelt als clustered_events,6_FFPE:chr7:77256138:A
+3,6_FFPE,chr7,77256281,77256280,AAATTGGAACG,-,PTPN12,p.Leu430PhefsTer4,c.1290_1300del,7.45454545454545,False,Not called,,,in bam: total count: 161 an Startposition; DEL 11; nicht gecallt durch mutect2,6_FFPE:chr7:77256281:-
+4,1_FF,chr17,33680410,33680410,C,T,SLFN11,p.Glu623Lys,c.1867G>A,64.75,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,kein PASS,1_FF:chr17:33680410:T
+4,2_FF,chrX,66765380,66765380,C,A,AR,p.Cys131Phe,c.392G>T,59.6842105263158,True,Filter Position (Intron/Genliste/Transkript),,,hat unsere internen Filterkriterien nicht erfüllt und wurde als benign/likely benign klassifiziert,2_FF:chrX:66765380:A
+4,3_FF,chr5,35875611,35875611,C,G,IL7R,,c.801-3C>G,36,True,Filter Position (Intron/Genliste/Transkript),,,intron variant/splice variant der als likely benign klassifiziert wurde,3_FF:chr5:35875611:G
+4,3_FF,chrX,76938153,76938153,C,G,ATRX,p.His865Gln,c.2595C>G,62.8461538461539,True,Andere Alteration,,,Sowohl die Referenz als auch die Alteration stimmen nicht überein. In unserem Call ist es G>C und wurde als benign bzw likely benign klassifiziert,3_FF:chrX:76938153:G
+4,3_FF,chrX,11157535,11157535,C,G,ARHGAP6,p.D791E,c.C2373G,40.8,True,Populationsfrequenz,,,MAF < 0.01; Zusätzlich die Referenz und Alteration an dieser Position stimmen nicht überein. Wir haben G>C an dieser Position.,3_FF:chrX:11157535:G
+4,3_FF,chrX,39911657,39911657,C,A,BCOR,,c.4977-4G>T,45.6,True,Populationsfrequenz,,,MAF < 0.01,3_FF:chrX:39911657:A
+4,4_FF,chr10,50678650,50678650,TC,AG,ERCC6,p.Glu1119Leu,c.3355_3356delinsCT,32.625,True,Andere Alteration,,,Sowohl die Referenz als auch die Alteration stimmen nicht überein. In unserem Call ist es T>A und wurde als benign bzw likely benign klassifiziert,4_FF:chr10:50678650:AG
+4,4_FF,chr10,50678893,50678893,C,G,ERCC6,p.Arg1038Thr,c.3113G>C,34.05,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,kein PASS,4_FF:chr10:50678893:G
+4,4_FF,chr11,94203750,94203750,C,T,MRE11,p.His302Tyr,c.904C>T,33.7058823529412,True,Filter Position (Intron/Genliste/Transkript),,,Die Variante wurde gecallt aber VEP hat als Gen MRE11A statt MRE11 angegeben und wurde somit nicht in der Liste der DNPM gefilterten Varianten mitaufgenommen. Die Variante wurde als VUS klassifiziert.,4_FF:chr11:94203750:T
+4,4_FF,chr11,108099927,108099927,T,A,ATM,p.Lys70Ter,c.208A>T,47.3,True,Filter Position (Intron/Genliste/Transkript),,,hat unsere internen Filterkriterien nicht erfüllt und wurde als benign/likely benign klassifiziert,4_FF:chr11:108099927:A
+4,4_FF,chr12,498126,498126,C,G,KDM5A,p.Glu44Asp,c.132G>C,5,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,kein PASS,4_FF:chr12:498126:G
+4,4_FF,chr17,37686940,37686940,C,G,CDK12,p.Val1282Leu,c.3844G>C,3.85714285714286,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,kein PASS,4_FF:chr17:37686940:G
+4,4_FF,chr5,56168830,56168830,C,T,MAP3K1,p.Gln562Ter,c.1684C>T,6,True,Filter Position (Intron/Genliste/Transkript),,,hat unsere internen Filterkriterien nicht erfüllt und wurde eher als likely benign eingestuft,4_FF:chr5:56168830:T
+4,5_FF,chr1,120539955,120539955,C,A,NOTCH2,p.Gly139Val,c.416G>T,9.5,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,kein PASS,5_FF:chr1:120539955:A
+4,5_FF,chr19,55295140,55295140,T,A,KIR2DL1,p.Cys308Ser,c.922T>A,33,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,kein PASS,5_FF:chr19:55295140:A
+4,5_FF,chr19,18885794,18885794,C,A,CRTC1,p.Gln520Lys,c.1558C>A,15.3,True,Filter Position (Intron/Genliste/Transkript),,,hat unsere internen Filterkriterien nicht erfüllt und wurde eher als likely benign eingestuft,5_FF:chr19:18885794:A
+4,5_FF,chr6,117609963,117609963,C,A,ROS1,p.E2246X,c.G6736T,6.22222222222222,True,Filter Position (Intron/Genliste/Transkript),,,hat unsere internen Filterkriterien nicht erfüllt und wurde eher als likely benign eingestuft,5_FF:chr6:117609963:A
+4,5_FF,chr8,95158195,95158196,C,T,CDH17,p.Gly710Arg,c.2128G>A,5.2,True,Filter Position (Intron/Genliste/Transkript),,,hat unsere internen Filterkriterien nicht erfüllt und wurde eher als likely benign eingestuft,5_FF:chr8:95158195:T
+4,5_FFPE,chr1,158590216,158590216,G,-,SPTA1,p.A2054fs,c.6161delC,14.9090909090909,False,Not called,,,Die Variante wurde weder vom Mutect2 noch vom Strelka gecallt,5_FFPE:chr1:158590216:-
+4,5_FFPE,chr11,49207253,49207253,C,A,FOLH1,p.Gly265Val,c.794G>T,48.588235294117645,True,Andere Alteration,,,,
+4,5_FFPE,chr12,69210726,69210736,GTAATTCTTCA,-,MDM2,,c.308+3_308+13del,9.66666666666667,False,Not called,,,Die Variante wurde weder vom Mutect2 noch vom Strelka gecallt,5_FFPE:chr12:69210726:-
+4,5_FFPE,chr15,45007841,45007850,TGAGTATGCC,-,B2M,p.D96fs,c.288_297del,11.2222222222222,False,Not called,,,Die Variante wurde weder vom Mutect2 noch vom Strelka gecallt,5_FFPE:chr15:45007841:-
+4,5_FFPE,chr16,68862194,68862194,C,A,CDH1,p.Gly761Val,c.2282G>T,38.1764705882353,True,Andere Alteration,,,,
+4,5_FFPE,chr19,18885794,18885794,C,A,CRTC1,p.Gln520Lys,c.1558C>A,25.6315789473684,True,Filter Position (Intron/Genliste/Transkript),,,hat unsere internen Filterkriterien nicht erfüllt und wurde eher als likely benign eingestuft,5_FFPE:chr19:18885794:A
+4,5_FFPE,chr19,55295140,55295140,T,A,KIR2DL1,p.Gln520Lys,c.922T>A,37.6666666666667,False,Not called,,,Die Variante wurde weder vom Mutect2 noch vom Strelka gecallt,5_FFPE:chr19:55295140:A
+4,5_FFPE,chr19,55253705,55253705,C,T,KIR2DL3,p.P117L,c.C350T,43.72727272727273,True,Andere Alteration,,,,
+4,5_FFPE,chr6,117609963,117609963,C,A,ROS1,p.Glu2246Ter,c.6736G>T,36.1666666666667,True,Filter Position (Intron/Genliste/Transkript),,,hat unsere internen Filterkriterien nicht erfüllt und wurde als likely benign eingestuft,5_FFPE:chr6:117609963:A
+4,5_FFPE,chr9,37015062,37015061,GATCTCCCAGGCAAACATGGTGG,-,PAX5,p.Pro107GlnfsTer11,c.320_342del,13,False,Not called,,,Die Variante wurde weder vom Mutect2 noch vom Strelka gecallt,5_FFPE:chr9:37015062:-
+4,6_FF,chr1,156844191,156844190,G,-,NTRK1,,c.1195+1del,27.1176470588235,False,Not called,,,Die Variante wurde weder vom Mutect2 noch vom Strelka gecallt,6_FF:chr1:156844191:-
+4,6_FF,chr13,32906619,32906618,A,-,BRCA2,p.Ala336GlnfsTer13,c.1005del,8.8125,False,Not called,,,Die Variante wurde weder vom Mutect2 noch vom Strelka gecallt,6_FF:chr13:32906619:-
+4,6_FF,chr7,151879682,151879682,T,C,KMT2C,,c.5266-3T>C,22.0769230769231,True,Andere Alteration,,,Sowohl die Referenz als auch die Alteration stimmen nicht überein. In unserem Call ist es A>G und wurde als benign bzw likely benign eingestuft,6_FF:chr7:151879682:C
+4,6_FF,chr7,151855941,151855942,CC,-,KMT2C,,c.11670+6_11670+7del,6.64285714285714,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,kein PASS,6_FF:chr7:151855941:-
+4,6_FF,chr7,140453193,140453193,T,G,BRAF,p.Asn581Thr,c.1742A>C,22.1,True,Filter Position (Intron/Genliste/Transkript),,,hat unsere internen Filterkriterien nicht erfüllt und wurde als likely benign eingestuft,6_FF:chr7:140453193:G
+4,6_FF,chr7,151855945,151855980,CACCTGTTTCAAGTGGGTAAACGTGTCAGTGCTAGA,-,KMT2C,,c.11638_11670+3del,8.55555555555556,False,Not called,,,Die Variante wurde weder vom Mutect2 noch vom Strelka gecallt,6_FF:chr7:151855945:-
+4,6_FFPE,chr1,156844191,156844190,G,-,NTRK1,,c.1195+1del,26.2,False,Not called,,,Die Variante wurde weder vom Mutect2 noch vom Strelka gecallt,6_FFPE:chr1:156844191:-
+4,6_FFPE,chr7,140453193,140453193,T,G,BRAF,p.Asn581Thr,c.1742A>C,27.4444444444444,True,Filter Position (Intron/Genliste/Transkript),,,hat unsere internen Filterkriterien nicht erfüllt und wurde als likely benign eingestuft,6_FFPE:chr7:140453193:G
+4,6_FFPE,chr7,77256281,77256280,AAATTGGAACG,-,PTPN12,p.Leu430PhefsTer4,c.1290_1300del,7.45454545454545,False,Not called,,,Die Variante wurde weder vom Mutect2 noch vom Strelka gecallt,6_FFPE:chr7:77256281:-
+4,6_FFPE,chr7,151855941,151855942,CC,-,KMT2C,,c.11670+6_11670+7del,7.7,False,Not called,,,Die Variante wurde weder vom Mutect2 noch vom Strelka gecallt,6_FFPE:chr7:151855941:-
+4,6_FFPE,chr7,151855945,151855980,CACCTGTTTCAAGTGGGTAAACGTGTCAGTGCTAGA,-,KMT2C,,c.11638_11670+3del,10.1666666666667,False,Not called,,,Die Variante wurde weder vom Mutect2 noch vom Strelka gecallt,6_FFPE:chr7:151855945:-
+4,6_FFPE,chr7,151879682,151879682,T,C,KMT2C,,c.5266-3T>C,29.4166666666667,True,Not called,,,hat unsere internen Filterkriterien nicht erfüllt und wurde eher als likely benign eingestuft,6_FFPE:chr7:151879682:C
+4,6_FFPE,chr7,66460346,66460346,T,A,SBDS,p.Met20Lys,c.59T>A,16.0,True,Andere Alteration,,,,
+4,6_FFPE,chr7,77256129,77256131,-,TA,PTPN12,p.Thr379IlefsTer49,c.1134_1135dup,17.6,True,Andere Alteration,,,,
+5,4_FF,chr10,50678650,50678650,T,A,ERCC6,p.E1119V,c.A3356T,35.7142857142857,True,Andere Alteration,"Wird bei uns zusammen mit der folgenden Variante gecalled (TC>AG) weil die beiden Varianten in Cis sind. Es ist sogar regelrecht falsch die beiden einzeln zu callen weil durch das zusammenspiel der beiden Varianten der Aminosaeureaustausch ein anderer ist, naemlich pE1119L.",,,4_FF:chr10:50678650:A
+5,4_FF,chr10,50678651,50678651,C,G,ERCC6,p.E1119Q,c.G3355C,36.1666666666667,True,Andere Alteration,Siehe oben.,,,4_FF:chr10:50678651:G
+5,4_FF,chr12,498126,498126,C,G,KDM5A,p.Glu44Asp,c.132G>C,5,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),Das statistische Modell von Varlociraptor schlaegt hier eher in Richtung Absent aus. Beim manuellen draufschauen halte ich das aber evtl. fuer zu konservativ. Es sind ja sogar 2 Reads dabei die die Variante mit ueberlappenden Mates unterstuetzen. Wir schauen da noch mal ins Modell.,,,4_FF:chr12:498126:G
+5,4_FF,chr7,140500256,140500256,C,T,BRAF,p.Glu296Lys,c.886G>A,5.58333333333333,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),"Varlociraptor ist sich unsicher ob es ein Artefakt sein koennte (40% W’keit), da es eine Tendenz zum Read Orientation bias gibt (fast all Reads die die Variante unterstuetzen sind F2R1. Dadurch fliegt die Variante bei der FDR-Kontrolle raus.",,,4_FF:chr7:140500256:T
+5,5_FF,chr1,120539955,120539955,C,A,NOTCH2,p.Gly139Val,c.416G>T,9.5,True,Artefaktfilter,Many reads at this locus (including those supporting the variant) have a low MAPQ. Varlociraptor considers it more likely that the variant is not present and the reads are false mappers. This is probably due to more information being available for the alignment since we use a pangenome.,,,5_FF:chr1:120539955:A
+5,5_FF,chr16,68862194,68862194,C,A,CDH1,0261769.4:p.Gly761Val,c.2282G>T,23.5,True,Andere Alteration,"Variant is correctly called, but as a haplotype (CGG>CGT). You just have to atomize the variant to correctly match it against your other callsets.",,,5_FF:chr16:68862194:A
+5,5_FF,chr19,55253705,55253705,C,T,KIR2DL3,p.Pro117Leu,c.350C>T,31.8235294117647,True,Artefaktfilter,"Slightly below the FDR control threshold, due to many low MAPQ reads when using pangenome alignment.",,,5_FF:chr19:55253705:T
+5,5_FF,chr19,55295140,55295140,T,A,KIR2DL1,p.Cys308Ser,c.922T>A,33,False,Artefaktfilter,Many reads at this locus (including those supporting the variant) have a low MAPQ. Varlociraptor considers it more likely that the variant is not present and the reads are false mappers. This is probably due to more information being available for the alignment since we use a pangenome.,,,5_FF:chr19:55295140:A
+5,5_FF,chr8,95158195,95158196,C,T,CDH17,p.Gly710Arg,c.2128G>A,5.2,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),Das statistische Modell von Varlociraptor schlaegt hier eher in Richtung Absent aus. Beim manuellen draufschauen halte ich das aber evtl. fuer zu konservativ. Es sind ja sogar 2 Reads dabei die die Variante mit ueberlappenden Mates unterstuetzen. Wir schauen da noch mal ins Modell.,,,5_FF:chr8:95158195:T
+5,6_FFPE,chr1,172628673,172628673,T,A,FASLG,p.Leu111Gln,c.332T>A,8.78571428571429,False,Andere Alteration,"With pangenome alignment, there seem to be no reads supporting a variant at that position. Thus the variant could be an artifact caused by  linear reference genomes.",,,6_FFPE:chr1:172628673:A
+5,6_FFPE,chr12,18435368,18435368,T,A,PIK3C2G,p.Gln118Leu,c.353A>T,20.8947368421053,True,Artefaktfilter,"Read orientation bias (all reads supporting the variant are F2R1), however, because of the low coverage Varlociraptor considers this very uncertain. It could also be true, but in total it just does not pass our FDR control.",,,6_FFPE:chr12:18435368:A
+5,6_FFPE,chr12,49445085,49445085,C,A,KMT2D,p.Gly794Val,c.2381G>T,11.3125,False,Andere Alteration,"With pangenome alignment, there seem to be no reads supporting a variant at that position. Thus the variant could be an artifact caused by  linear reference genomes.",,,6_FFPE:chr12:49445085:A
+5,6_FFPE,chr17,7578461,7578461,C,A,TP53,p.Val157Phe,c.469G>T,11.2352941176471,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),"Low coverage, few reads, uncertain call that is sorted out during FDR control.",,,6_FFPE:chr17:7578461:A
+5,6_FFPE,chr7,77256129,77256131,-,TA,PTPN12,p.Thr379IlefsTer49,c.1134_1135dup,17.6,False,Andere Alteration,"In Cis with the next variant, thus called as one haplotype (CTACTG>CTATAGTG).",,,6_FFPE:chr7:77256129:TA
+5,6_FFPE,chr7,77256132,77256132,C,G,PTPN12,p.Thr379Ser,c.1136C>G,17.5454545454545,False,Andere Alteration,This variant does not occur alone but in Cis with the previous one. Thus the single amino acid exchange being called by others here is a false positive.,,,6_FFPE:chr7:77256132:G
+5,6_FFPE,chr7,77256138,77256138,C,A,PTPN12,p.Trp381Leu,c.1142G>T,17.8461538461538,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),"Low coverage, few reads, uncertain call that is sorted out during FDR control.",,,6_FFPE:chr7:77256138:A
+5,6_FFPE,chr7,151855941,151855942,CC,-,KMT2C,,c.11670+6_11670+7del,7.7,False,Fehlerhaft gefiltert (z.b. falscher Schwellenwert),"We had excluded intronic and intergenic variants in our pipeline config, sorry!",,,6_FFPE:chr7:151855941:-
+5,6_FFPE,chr7,151855945,151855980,CACCTGTTTCAAGTGGGTAAACGTGTCAGTGCTAGA,-,KMT2C,,c.11638_11670+3del,9.85714285714286,False,Fehlerhaft gefiltert (z.b. falscher Schwellenwert),"We had excluded intronic and intergenic variants in our pipeline config, sorry!",,,6_FFPE:chr7:151855945:-
+6,1_FF,chr13,28964115,28964115,T,C,FLT1,p.Asn596Ser,c.1787A>G,25.95,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),nicht gecallt,,,1_FF:chr13:28964115:C
+6,1_FF,chr13,49027133,49027133,C,A,RB1,p.Ser567Ter,c.1700C>A,59.7142857142857,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),zuwenig reads in normal sample,,,1_FF:chr13:49027133:A
+6,1_FF,chr17,33680410,33680410,C,T,SLFN11,p.Glu623Lys,c.1867G>A,64.75,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),zuwenig reads in normal*tumor sample,,,1_FF:chr17:33680410:T
+6,2_FF,chr1,243809222,243809222,T,G,AKT3,p.Asp134Glu,c.402T>G,30.6666666666667,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),nicht gecallt,,,2_FF:chr1:243809222:G
+6,2_FF,chr13,32913703,32913703,T,A,BRCA2,p.Asp1737Glu,c.5211T>A,31.3,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),nicht gecallt,,,2_FF:chr13:32913703:A
+6,2_FF,chr14,45650901,45650901,T,C,FANCM,p.Ile1460Thr,c.4379T>C,30.6,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),zuwenig reads in normal sample,,,2_FF:chr14:45650901:C
+6,3_FF,chr5,35875611,35875611,C,G,IL7R,,c.801-3C>G,36,True,Filter Position (Intron/Genliste/Transkript),splice_region_variant,,,3_FF:chr5:35875611:G
+6,3_FF,chr5,131915661,131915661,C,T,RAD50,p.Ala220Val,c.659C>T,9.35294117647059,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),nicht gecallt,,,3_FF:chr5:131915661:T
+6,3_FF,chrX,11157535,11157535,C,G,ARHGAP6,p.D791E,c.C2373G,40.8,True,Populationsfrequenz,29 % in gnomADe_ASJ,,,3_FF:chrX:11157535:G
+6,3_FF,chrX,39911657,39911657,C,A,BCOR,,c.4977-4G>T,45.6,True,Filter Position (Intron/Genliste/Transkript),splice_region_variant wurden gefiltert,,,3_FF:chrX:39911657:A
+6,3_FF,chrX,76938153,76938153,C,G,ATRX,p.His865Gln,c.2595C>G,62.8461538461539,False,Populationsfrequenz,1.4 % in gnomADe_NFE,,,3_FF:chrX:76938153:G
+6,4_FF,chr10,50678650,50678650,TC,AG,ERCC6,p.Glu1119Leu,c.3355_3356delinsCT,32.625,True,Andere Alteration,"Die beiden ERCC6 Varianten wurden nur als eine Variante mit cDNA c.3355_3356delinsCT und HGSVp p.Glu1119Leu berichtet. Daher wurde Sie gefunden, aber die HGSV Nomenklatur nicht korrekt angewandt. Die Variante müsste als c.3356_3357delinsAG p.Glu1119Val berichtet werden.",,,4_FF:chr10:50678650:AG
+6,4_FF,chr10,50678651,50678651,C,G,ERCC6,p.E1119Q,c.G3355C,36.1666666666667,True,Andere Alteration,"Die beiden ERCC6 Varianten wurden nur als eine Variante mit cDNA c.3355_3356delinsCT und HGSVp p.Glu1119Leu berichtet. Daher wurde Sie gefunden, aber die HGSV Nomenklatur nicht korrekt angewandt. Die Variante müsste als c.3356_3357delinsAG p.Glu1119Val berichtet werden.",,,4_FF:chr10:50678651:G
+6,4_FF,chr11,48134485,48134485,T,G,PTPRJ,p.Gln101Pro,c.302A>C,5.2,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),nicht gecallt,,,4_FF:chr11:48134485:G
+6,4_FF,chr12,498126,498126,C,G,KDM5A,p.Glu44Asp,c.132G>C,5,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),nicht gecallt,,,4_FF:chr12:498126:G
+6,4_FF,chr17,37686940,37686940,C,G,CDK12,p.Val1282Leu,c.3844G>C,3.85714285714286,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),Unter 5% VAF threshold,,,4_FF:chr17:37686940:G
+6,4_FF,chr22,30070871,30070871,C,T,NF2,p.Glu463Lys,c.1387G>A,31.8947368421053,True,Populationsfrequenz,0.1% in gnomADe_AFR,,,4_FF:chr22:30070871:T
+6,4_FF,chr7,116414934,116414934,C,A,MET,,c.3083-1G>T,75.6842105263158,True,Filter Position (Intron/Genliste/Transkript),splice_acceptor_variant,,,4_FF:chr7:116414934:A
+6,5_FF,chr10,84744988,84744988,C,A,NRG3,p.Ser573Tyr,c.1718C>A,9.21052631578947,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),nicht gecallt,,,5_FF:chr10:84744988:A
+6,5_FF,chr11,49175820,49175820,C,A,FOLH1,p.Met616Ile,c.1848G>T,23.05,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),nicht gecallt,,,5_FF:chr11:49175820:A
+6,5_FF,chr12,120536740,120536740,C,T,RAB35,,c.353-1G>A,19.8,True,Filter Position (Intron/Genliste/Transkript),splice_acceptor_variant,,,5_FF:chr12:120536740:T
+6,5_FF,chr19,55295140,55295140,T,A,KIR2DL1,p.Cys308Ser,c.922T>A,33,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),nicht gecallt,,,5_FF:chr19:55295140:A
+6,5_FF,chr3,47164187,47164187,C,G,SETD2,p.Asp647His,c.1939G>C,5.92307692307692,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),nicht gecallt,,,5_FF:chr3:47164187:G
+6,5_FF,chr6,117609963,117609963,C,A,ROS1,p.E2246X,c.G6736T,6.22222222222222,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),nicht gecallt,,,5_FF:chr6:117609963:A
+6,5_FF,chr8,95158195,95158196,C,T,CDH17,p.Gly710Arg,c.2128G>A,5.2,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),nicht gecallt,,,5_FF:chr8:95158195:T
+6,5_FFPE,chr1,158590216,158590216,G,-,SPTA1,p.A2054fs,c.6161delC,14.9090909090909,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),nicht gecallt,,,5_FFPE:chr1:158590216:-
+6,5_FFPE,chr10,84744988,84744988,C,A,NRG3,p.Ser573Tyr,c.1718C>A,20.9333333333333,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),nicht gecallt,,,5_FFPE:chr10:84744988:A
+6,5_FFPE,chr11,49175820,49175820,C,A,FOLH1,p.Met616Ile,c.1848G>T,48.9090909090909,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),nicht gecallt,,,5_FFPE:chr11:49175820:A
+6,5_FFPE,chr12,69210726,69210736,GTAATTCTTCA,-,MDM2,,c.308+3_308+13del,9.66666666666667,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),nicht gecallt,,,5_FFPE:chr12:69210726:-
+6,5_FFPE,chr12,120536740,120536740,C,T,RAB35,,c.353-1G>A,39.8333333333333,True,Filter Position (Intron/Genliste/Transkript),splice_acceptor_variant,,,5_FFPE:chr12:120536740:T
+6,5_FFPE,chr15,45007841,45007850,TGAGTATGCC,-,B2M,p.D96fs,c.288_297del,11.2222222222222,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),nicht gecallt,,,5_FFPE:chr15:45007841:-
+6,5_FFPE,chr19,55253705,55253705,C,T,KIR2DL3,p.P117L,c.C350T,43.7272727272727,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),nicht gecallt,,,5_FFPE:chr19:55253705:T
+6,5_FFPE,chr19,55295140,55295140,T,A,KIR2DL1,p.Gln520Lys,c.922T>A,37.6666666666667,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),nicht gecallt,,,5_FFPE:chr19:55295140:A
+6,5_FFPE,chr2,16085968,16085968,C,T,MYCN,p.Arg382Cys,c.1144C>T,15.0625,True,Fehlerhaft gefiltert (z.b. falscher Schwellenwert),,,,5_FFPE:chr2:16085968:T
+6,5_FFPE,chr5,38968044,38968044,C,G,RICTOR,,c.1060+1G>C,15,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),nicht gecallt,,,5_FFPE:chr5:38968044:G
+6,5_FFPE,chr5,149514514,149514514,C,T,PDGFRB,p.E144K,c.G430A,7.66666666666667,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),nicht gecallt,,,5_FFPE:chr5:149514514:T
+6,5_FFPE,chr6,117609963,117609963,C,A,ROS1,p.Glu2246Ter,c.6736G>T,36.1666666666667,False,Fehlerhaft gefiltert (z.b. falscher Schwellenwert),,,,5_FFPE:chr6:117609963:A
+6,5_FFPE,chr9,37015062,37015061,GATCTCCCAGGCAAACATGGTGG,-,PAX5,p.Pro107GlnfsTer11,c.320_342del,13,False,Fehlerhaft gefiltert (z.b. falscher Schwellenwert),,,,5_FFPE:chr9:37015062:-
+6,5_FFPE,chr9,80537112,80537112,T,A,GNAQ,p.T96S,c.286A>T,12.4,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),nicht gecallt,,,5_FFPE:chr9:80537112:A
+6,5_FFPE,chrX,76829795,76829795,C,G,ATRX,p.Asp2082Glu,c.6246C>G,35.6923076923077,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),FILTER flag von DRAGEN: too_few_supporting_reads;weak_evidence,,,5_FFPE:chrX:76829795:G
+6,6_FF,chr1,27683952,27683952,T,C,MAP3K6,p.Leu1066Pro,c.3197T>C,6.6,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),Allelfraktion < 5 % (2.4%),,,6_FF:chr1:27683952:C
+6,6_FF,chr12,21628407,21628407,C,T,RECQL,p.Arg404His,c.1211G>A,3.28571428571429,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),Allelfraktion < 5 % 42.4%),,,6_FF:chr12:21628407:T
+6,6_FF,chr7,77256129,77256131,-,TA,PTPN12,p.Thr379IlefsTer49,c.1134_1135dup,19.3846153846154,True,Andere Alteration,Wurde mit benachbarter Variante zusammengefasst unter Position 77256132 als Insertion von C zu TAG und mit anderemHGSVc: c.1136delinsTAC,,,6_FF:chr7:77256129:TA
+6,6_FF,chr7,77256132,77256132,C,G,PTPN12,p.Thr379Ser,c.1136C>G,19,True,Andere Alteration,Wurde mit benachbarter Variante zusammengefasst unter Position 77256132 als Insertion von C zu TAG und mit anderemHGSVc: c.1136delinsTAC,,,6_FF:chr7:77256132:G
+6,6_FF,chr7,77256281,77256280,AAATTGGAACG,-,PTPN12,p.Leu430PhefsTer4,c.1290_1300del,8.58823529411765,False,Andere Alteration,Wurde korrigiert auf: Pos. 77256285 mit Deletion TGGAACGAAAATT>T und selben HGSVc und HGSVp,,,6_FF:chr7:77256281:-
+6,6_FF,chr7,151855945,151855980,CACCTGTTTCAAGTGGGTAAACGTGTCAGTGCTAGA,-,KMT2C,,c.11638_11670+3del,8.55555555555556,False,Andere Alteration,Wurde korrigiert auf: Pos. 151855941 mit Deletion CCCTCACCTGTTTCAAGTGGGTAAACGTGTCAGTGCTAGA>CT und selben HGSVc und HGSVp,,,6_FF:chr7:151855945:-
+6,6_FF,chr7,151879682,151879682,T,C,KMT2C,,c.5266-3T>C,22.0769230769231,True,Filter Position (Intron/Genliste/Transkript),splice_region_variant,,,6_FF:chr7:151879682:C
+6,6_FF,chrX,14882933,14882933,T,C,FANCB,p.Ser234Gly,c.700A>G,6,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),nicht gecallt,,,6_FF:chrX:14882933:C
+6,6_FFPE,chr7,77256129,77256131,-,TA,PTPN12,p.Thr379IlefsTer49,c.1134_1135dup,17.6,True,Andere Alteration,Wurde mit benachbarter Variante zusammengefasst unter Position 77256132 als Insertion von C zu TAG und mit anderemHGSVc: c.1136delinsTAC,,,6_FFPE:chr7:77256129:TA
+6,6_FFPE,chr7,77256132,77256132,C,G,PTPN12,p.Thr379Ser,c.1136C>G,17.5454545454545,True,Andere Alteration,Wurde mit benachbarter Variante zusammengefasst unter Position 77256132 als Insertion von C zu TAG und mit anderemHGSVc: c.1136delinsTAC,,,6_FFPE:chr7:77256132:G
+6,6_FFPE,chr7,77256281,77256280,AAATTGGAACG,-,PTPN12,p.Leu430PhefsTer4,c.1290_1300del,7.45454545454545,False,Andere Alteration,Wurde korrigiert auf: Pos. 77256285 mit Deletion TGGAACGAAAATT>T und selben HGSVc und HGSVp,,,6_FFPE:chr7:77256281:-
+6,6_FFPE,chr7,151855945,151855980,CACCTGTTTCAAGTGGGTAAACGTGTCAGTGCTAGA,-,KMT2C,,c.11638_11670+3del,10.1666666666667,False,Andere Alteration,Wurde korrigiert auf: Pos. 151855941 mit Deletion CCCTCACCTGTTTCAAGTGGGTAAACGTGTCAGTGCTAGA>CT und selben HGSVc und HGSVp,,,6_FFPE:chr7:151855945:-
+6,6_FFPE,chr7,151879682,151879682,T,C,KMT2C,,c.5266-3T>C,29.4166666666667,True,Filter Position (Intron/Genliste/Transkript),splice_region_variant,,,6_FFPE:chr7:151879682:C
+7,2_FF,chr1,27692974,27692974,T,A,MAP3K6,p.Cys39Ser,c.115T>A,29.7333333333333,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),only one ALT per strand,,,2_FF:chr1:27692974:A
+7,3_FF,chrX,39911657,39911657,C,A,BCOR,,c.4977-4G>T,45.6,True,Filter Position (Intron/Genliste/Transkript),intronic,,,3_FF:chrX:39911657:A
+7,4_FF,chr10,50678650,50678650,TC,AG,ERCC6,p.Glu1119Leu,c.3355_3356delinsCT,32.625,True,Andere Alteration,called as 2 single nucleotide variants,,,4_FF:chr10:50678650:AG
+7,4_FF,chr11,48134485,48134485,T,G,PTPRJ,p.Gln101Pro,c.302A>C,5.2,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),"ALT frequency 0.04, 1 ALT in control",,,4_FF:chr11:48134485:G
+7,4_FF,chr11,94203750,94203750,C,T,MRE11,p.His302Tyr,c.904C>T,33.7058823529412,True,Andere Alteration,annotated as MRE11A,,,4_FF:chr11:94203750:T
+7,4_FF,chr12,498126,498126,C,G,KDM5A,p.Glu44Asp,c.132G>C,5,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),"only 2 ALT from reverse, none forward",,,4_FF:chr12:498126:G
+7,4_FF,chr17,37686940,37686940,C,G,CDK12,p.Val1282Leu,c.3844G>C,3.85714285714286,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),low VAF,,,4_FF:chr17:37686940:G
+7,4_FF,chr17,33434094,33434095,-,T,RAD51D,p.Asn151LysfsTer23,c.452dup,46.15,True,Andere Alteration,"annotated as frameshift insertion RAD51D,RAD51L3-RFFL",,,4_FF:chr17:33434094:T
+7,4_FF,chr7,116414934,116414934,C,A,MET,,c.3083-1G>T,75.6842105263158,True,Fehlerhaft gefiltert (z.b. falscher Schwellenwert),splicing accidentally omitted during reformatting for DNPM,,,4_FF:chr7:116414934:A
+7,5_FF,chr1,120539955,120539955,C,A,NOTCH2,p.Gly139Val,c.416G>T,9.5,True,Fehlerhaft gefiltert (z.b. falscher Schwellenwert),lost during dbNSFP annotation in workflow,,,5_FF:chr1:120539955:A
+7,5_FF,chr12,120536740,120536740,C,T,RAB35,,c.353-1G>A,19.8,True,Fehlerhaft gefiltert (z.b. falscher Schwellenwert),splicing accidentally omitted during reformatting for DNPM,,,5_FF:chr12:120536740:T
+7,5_FF,chr12,56349963,56349963,C,G,PMEL,p.Arg465Ser,c.1395G>C,6.41666666666667,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),low VAF,,,5_FF:chr12:56349963:G
+7,5_FF,chr19,55295140,55295140,T,A,KIR2DL1,p.Cys308Ser,c.922T>A,33,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),only 2 reverse reads with mapping quality > 30,,,5_FF:chr19:55295140:A
+7,5_FF,chr3,47164187,47164187,C,G,SETD2,p.Asp647His,c.1939G>C,5.92307692307692,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),low VAF,,,5_FF:chr3:47164187:G
+7,5_FF,chr4,55156602,55156602,C,A,PDGFRA,p.Lys1001Asn,c.3003G>T,9.17647058823529,True,Andere Alteration,"annotated as FIP1L1,PDGFRA",,,5_FF:chr4:55156602:A
+7,5_FF,chr8,95158195,95158196,C,T,CDH17,p.Gly710Arg,c.2128G>A,5.2,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),low VAF,,,5_FF:chr8:95158195:T
+7,5_FFPE,chr1,120539955,120539955,C,A,NOTCH2,p.Gly139Val,c.416G>T,19.4375,True,Fehlerhaft gefiltert (z.b. falscher Schwellenwert),lost during dbNSFP annotation,,,5_FFPE:chr1:120539955:A
+7,5_FFPE,chr11,49175820,49175820,C,A,FOLH1,p.Met616Ile,c.1848G>T,48.9090909090909,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),only forward ALT reads,,,5_FFPE:chr11:49175820:A
+7,5_FFPE,chr12,120536740,120536740,C,T,RAB35,,c.353-1G>A,39.8333333333333,True,Fehlerhaft gefiltert (z.b. falscher Schwellenwert),splicing accidentally omitted during reformatting for DNPM,,,5_FFPE:chr12:120536740:T
+7,5_FFPE,chr12,69210726,69210736,GTAATTCTTCA,-,MDM2,,c.308+3_308+13del,9.66666666666667,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),low VAF,,,5_FFPE:chr12:69210726:-
+7,5_FFPE,chr19,55295140,55295140,T,A,KIR2DL1,p.Gln520Lys,c.922T>A,37.6666666666667,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),no reads with mapping quality > 30,,,5_FFPE:chr19:55295140:A
+7,5_FFPE,chr4,55156602,55156602,C,A,PDGFRA,p.Lys1001Asn,c.3003G>T,15.8235294117647,True,Andere Alteration,"annotated as FIP1L1,PDGFRA",,,5_FFPE:chr4:55156602:A
+7,5_FFPE,chr5,38968044,38968044,C,G,RICTOR,,c.1060+1G>C,15,False,Fehlerhaft gefiltert (z.b. falscher Schwellenwert),splicing accidentally omitted during reformatting for DNPM,,,5_FFPE:chr5:38968044:G
+7,5_FFPE,chr9,80537112,80537112,T,A,GNAQ,p.T96S,c.286A>T,12.4,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),"low VAF, biases",,,5_FFPE:chr9:80537112:A
+7,6_FF,chr1,27683952,27683952,T,C,MAP3K6,p.Leu1066Pro,c.3197T>C,6.6,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),low VAF,,,6_FF:chr1:27683952:C
+7,6_FF,chr12,49445085,49445085,C,A,KMT2D,p.Gly794Val,c.2381G>T,9.875,True,Artefaktfilter,in tandem repeat,,,6_FF:chr12:49445085:A
+7,6_FF,chr12,21628407,21628407,C,T,RECQL,p.Arg404His,c.1211G>A,3.28571428571429,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),"ALT frequency 0.04, 2 low quality ALT in control",,,6_FF:chr12:21628407:T
+7,6_FF,chr7,77256132,77256132,C,G,PTPN12,p.Thr379Ser,c.1136C>G,19,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),discarded by bcftools filters,,,6_FF:chr7:77256132:G
+7,6_FF,chr7,77256138,77256138,C,A,PTPN12,p.Trp381Leu,c.1142G>T,19.2666666666667,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),discarded by bcftools filters,,,6_FF:chr7:77256138:A
+7,6_FF,chr7,151855945,151855980,CACCTGTTTCAAGTGGGTAAACGTGTCAGTGCTAGA,-,KMT2C,,c.11638_11670+3del,8.55555555555556,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),low VAF,,,6_FF:chr7:151855945:-
+7,6_FF,chr7,151879682,151879682,T,C,KMT2C,,c.5266-3T>C,22.0769230769231,True,Filter Position (Intron/Genliste/Transkript),intronic,,,6_FF:chr7:151879682:C
+7,6_FFPE,chr12,49445085,49445085,C,A,KMT2D,p.Gly794Val,c.2381G>T,11.3125,True,Artefaktfilter,in tandem repeat,,,6_FFPE:chr12:49445085:A
+7,6_FFPE,chr7,77256132,77256132,C,G,PTPN12,p.Thr379Ser,c.1136C>G,17.5454545454545,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),discarded by bcftools filters,,,6_FFPE:chr7:77256132:G
+7,6_FFPE,chr7,77256138,77256138,C,A,PTPN12,p.Trp381Leu,c.1142G>T,17.8461538461538,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),discarded by bcftools filters,,,6_FFPE:chr7:77256138:A
+7,6_FFPE,chr7,151855941,151855942,CC,-,KMT2C,,c.11670+6_11670+7del,7.7,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),low VAF,,,6_FFPE:chr7:151855941:-
+7,6_FFPE,chr7,151855945,151855980,CACCTGTTTCAAGTGGGTAAACGTGTCAGTGCTAGA,-,KMT2C,,c.11638_11670+3del,10.1666666666667,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),low VAF,,,6_FFPE:chr7:151855945:-
+7,6_FFPE,chr7,151879682,151879682,T,C,KMT2C,,c.5266-3T>C,29.4166666666667,True,Filter Position (Intron/Genliste/Transkript),intronic,,,6_FFPE:chr7:151879682:C
+9,2_FF,chr5,112178585,112178585,T,C,APC,p.Ser2432Pro,c.7294T>C,30.65,True,Not called,,,Vom Variant Caller gar nicht gecallt; coverage: 169x in Tu und 55x in Ctrl,2_FF:chr5:112178585:C
+9,3_FF,chr5,131915661,131915661,C,T,RAD50,p.Ala220Val,c.659C>T,9.35294117647059,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,coverage: 146x in Tu und 15x in Ctrl,3_FF:chr5:131915661:T
+9,3_FF,chrX,11157535,11157535,C,G,ARHGAP6,p.D791E,c.C2373G,40.8,False,Artefaktfilter,,,,3_FF:chrX:11157535:G
+9,3_FF,chrX,76938153,76938153,C,G,ATRX,p.His865Gln,c.2595C>G,62.8461538461539,False,Artefaktfilter,,,,3_FF:chrX:76938153:G
+9,3_FF,chrX,39911657,39911657,C,A,BCOR,,c.4977-4G>T,45.6,False,Populationsfrequenz,,,Vom Variant Caller gar nicht gecallt aber Populationsfrequenz 17 % in GnomAD; coverage:108x in Tu und 8x in Ctrl,3_FF:chrX:39911657:A
+9,4_FF,chr10,50678650,50678650,TC,AG,ERCC6,p.Glu1119Leu,c.3355_3356delinsCT,32.625,True,Andere Alteration,,,als zwei einzelne Varianten gecallt: T>A und C>G,4_FF:chr10:50678650:AG
+9,4_FF,chr11,108114737,108114736,T,-,ATM,p.Leu186Ter,c.557del,45.3,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,coverage: 57x in Tu und 22x in Ctrl,4_FF:chr11:108114737:-
+9,4_FF,chr17,37686940,37686940,C,G,CDK12,p.Val1282Leu,c.3844G>C,3.85714285714286,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,Variante mit 3% unter AF Filter; coverage: 1446x in Tu und 83x in Ctrl,4_FF:chr17:37686940:G
+9,4_FF,chr5,56168830,56168830,C,T,MAP3K1,p.Gln562Ter,c.1684C>T,6,False,Artefaktfilter,,,,4_FF:chr5:56168830:T
+9,4_FF,chrX,133512045,133512045,C,G,PHF6,p.Ser50Cys,c.149C>G,34.45,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,coverage: 22x in Tu und 15x in Ctrl,4_FF:chrX:133512045:G
+9,5_FF,chr12,56349963,56349963,C,G,PMEL,p.Arg465Ser,c.1395G>C,6.41666666666667,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,Variante mit 4% unter AF Filter; coverage: 238x in Tu und 43x in Ctrl,5_FF:chr12:56349963:G
+9,5_FF,chr19,55295140,55295140,T,A,KIR2DL1,p.Cys308Ser,c.922T>A,33,False,Artefaktfilter,,,,5_FF:chr19:55295140:A
+9,5_FF,chr3,47164187,47164187,C,G,SETD2,p.Asp647His,c.1939G>C,5.92307692307692,False,Not called,,,Vom Variant Caller gar nicht gecallt; coverage: 67x in Tu und 11x in Ctrl,5_FF:chr3:47164187:G
+9,5_FF,chr6,117609963,117609963,C,A,ROS1,p.E2246X,c.G6736T,6.22222222222222,False,Not called,,,Vom Variant Caller gar nicht gecallt; coverage: 65x in Tu und 21x in Ctrl,5_FF:chr6:117609963:A
+9,5_FF,chr8,95158195,95158196,C,T,CDH17,p.Gly710Arg,c.2128G>A,5.2,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,Variante mit 4% unter AF Filter; coverage: 266x in Tu und 38x in Ctrl,5_FF:chr8:95158195:T
+9,5_FFPE,chr1,158590216,158590216,G,-,SPTA1,p.A2054fs,c.6161delC,14.9090909090909,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,coverage: 124x in Tu und 30x in Ctrl,5_FFPE:chr1:158590216:-
+9,5_FFPE,chr12,69210726,69210736,GTAATTCTTCA,-,MDM2,,c.308+3_308+13del,9.66666666666667,False,Not called,,,Vom Variant Caller gar nicht gecallt; coverage: 238x in Tu und 39x in Ctrl,5_FFPE:chr12:69210726:-
+9,5_FFPE,chr15,45007841,45007850,TGAGTATGCC,-,B2M,p.D96fs,c.288_297del,11.2222222222222,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,coverage: 167x in Tu und 48x in Ctrl,5_FFPE:chr15:45007841:-
+9,5_FFPE,chr19,55295140,55295140,T,A,KIR2DL1,p.Gln520Lys,c.922T>A,37.6666666666667,False,Artefaktfilter,,,,5_FFPE:chr19:55295140:A
+9,5_FFPE,chr5,38968044,38968044,C,G,RICTOR,,c.1060+1G>C,15,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,Variante knapp unter AF Filter; coverage: 89x in Tu und 7x in Ctrl,5_FFPE:chr5:38968044:G
+9,5_FFPE,chr6,117609963,117609963,C,A,ROS1,p.Glu2246Ter,c.6736G>T,36.1666666666667,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,coverage: 65x in Tu und 21x in Ctrl,5_FFPE:chr6:117609963:A
+9,5_FFPE,chr9,37015062,37015061,GATCTCCCAGGCAAACATGGTGG,-,PAX5,p.Pro107GlnfsTer11,c.320_342del,13,False,Not called,,,Vom Variant Caller gar nicht gecallt; coverage: 202x in Tu und 43x in Ctrl,5_FFPE:chr9:37015062:-
+9,5_FFPE,chr9,80537112,80537112,T,A,GNAQ,p.T96S,c.286A>T,12.4,False,Not called,,,Vom Variant Caller gar nicht gecallt; coverage: 160x in Tu und 33x in Ctrl,5_FFPE:chr9:80537112:A
+9,5_FFPE,chrX,76829795,76829795,C,G,ATRX,p.Asp2082Glu,c.6246C>G,35.6923076923077,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,coverage: 70x in Tu und 12x in Ctrl,5_FFPE:chrX:76829795:G
+9,6_FF,chr12,21628407,21628407,C,T,RECQL,p.Arg404His,c.1211G>A,3.28571428571429,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,Variante knapp unter AF Filter; coverage: 376x in Tu und 43x in Ctrl,6_FF:chr12:21628407:T
+9,6_FF,chr13,32906619,32906618,A,-,BRCA2,p.Ala336GlnfsTer13,c.1005del,8.8125,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,coverage: 97x in Tu und 40x in Ctrl,6_FF:chr13:32906619:-
+9,6_FF,chr7,77256129,77256131,-,TA,PTPN12,p.Thr379IlefsTer49,c.1134_1135dup,19.3846153846154,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,coverage: 201x in Tu und 44x in Ctrl,6_FF:chr7:77256129:TA
+9,6_FF,chr7,77256132,77256132,C,G,PTPN12,p.Thr379Ser,c.1136C>G,19,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,coverage: 193x in Tu und 44x in Ctrl,6_FF:chr7:77256132:G
+9,6_FF,chr7,77256138,77256138,C,A,PTPN12,p.Trp381Leu,c.1142G>T,19.2666666666667,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,coverage: 193x in Tu und 43x in Ctrl,6_FF:chr7:77256138:A
+9,6_FF,chr7,66460346,66460346,T,A,SBDS,p.Met20Lys,c.59T>A,21.2777777777778,True,Not called,,,Vom Variant Caller gar nicht gecallt,6_FF:chr7:66460346:A
+9,6_FF,chr7,151855941,151855942,CC,-,KMT2C,,c.11670+6_11670+7del,6.64285714285714,False,Not called,,,"Vom Variant Caller gar nicht gecallt, Position 7-151855941 aber in Artefakteliste; coverage: 179x in Tu und 47x in Ctrl",6_FF:chr7:151855941:-
+9,6_FF,chr7,151855945,151855980,CACCTGTTTCAAGTGGGTAAACGTGTCAGTGCTAGA,-,KMT2C,,c.11638_11670+3del,8.55555555555556,False,Not called,,,Vom Variant Caller gar nicht gecallt; coverage: 171x in Tu und 45x in Ctrl,6_FF:chr7:151855945:-
+9,6_FF,chrX,14882933,14882933,T,C,FANCB,p.Ser234Gly,c.700A>G,6,False,Not called,,,"Vom Variant Caller gar nicht gecallt, aber nur 1% AF;  coverage: 85x in Tu und 31x in Ctrl",6_FF:chrX:14882933:C
+9,6_FFPE,chr1,172628673,172628673,T,A,FASLG,p.Leu111Gln,c.332T>A,8.78571428571429,True,Not called,,,Vom Variant Caller gar nicht gecallt; coverage: 157x in Tu und 45x in Ctrl,6_FFPE:chr1:172628673:A
+9,6_FFPE,chr16,50784077,50784077,C,A,CYLD,p.Arg156Ser,c.468G>T,14.3888888888889,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,Variante mit 4% unter AF Filter coverage: 177x in Tu und 49x in Ctrl,6_FFPE:chr16:50784077:A
+9,6_FFPE,chr7,77256129,77256131,-,TA,PTPN12,p.Thr379IlefsTer49,c.1134_1135dup,17.6,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,coverage: 194x in Tu und 44x in Ctrl,6_FFPE:chr7:77256129:TA
+9,6_FFPE,chr7,77256132,77256132,C,G,PTPN12,p.Thr379Ser,c.1136C>G,17.5454545454545,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,coverage: 190x in Tu und 44x in Ctrl,6_FFPE:chr7:77256132:G
+9,6_FFPE,chr7,77256138,77256138,C,A,PTPN12,p.Trp381Leu,c.1142G>T,17.8461538461538,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,coverage: 205x in Tu und 43x in Ctrl,6_FFPE:chr7:77256138:A
+9,6_FFPE,chr7,77256281,77256280,AAATTGGAACG,-,PTPN12,p.Leu430PhefsTer4,c.1290_1300del,7.45454545454545,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,coverage: 94x in Tu und 52x in Ctrl,6_FFPE:chr7:77256281:-
+9,6_FFPE,chr7,151855941,151855942,CC,-,KMT2C,,c.11670+6_11670+7del,7.7,False,Not called,,,"Vom Variant Caller gar nicht gecallt, Position 7-151855941 aber in Artefakteliste",6_FFPE:chr7:151855941:-
+9,6_FFPE,chr7,151855945,151855980,CACCTGTTTCAAGTGGGTAAACGTGTCAGTGCTAGA,-,KMT2C,,c.11638_11670+3del,10.1666666666667,False,Not called,,,Vom Variant Caller gar nicht gecallt; coverage: 147x in Tu und 45x in Ctrl,6_FFPE:chr7:151855945:-
+10,1_FF,chr17,33680410,33680410,C,T,SLFN11,p.Glu623Lys,c.1867G>A,64.75,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,,1_FF:chr17:33680410:T
+10,2_FF,chr1,40363301,40363301,C,A,MYCL,p.Val310Leu,c.928G>T,31.3,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,,2_FF:chr1:40363301:A
+10,2_FF,chr17,5045353,5045353,C,T,USP6,p.Met543Ile,c.1629G>A,32,True,Not called,,,Nicht gecallt,2_FF:chr17:5045353:T
+10,3_FF,chr5,35875611,35875611,C,G,IL7R,,c.801-3C>G,36,True,Filter Position (Intron/Genliste/Transkript),,,Variant_Classification: intron,3_FF:chr5:35875611:G
+10,3_FF,chrX,39911657,39911657,C,A,BCOR,,c.4977-4G>T,45.6,True,Filter Position (Intron/Genliste/Transkript),,,Variant_Classification: intron,3_FF:chrX:39911657:A
+10,4_FF,chr10,50678650,50678650,T,A,ERCC6,p.E1119V,c.A3356T,35.7142857142857,True,Andere Alteration,,,,4_FF:chr10:50678650:A
+10,4_FF,chr10,50678651,50678651,C,G,ERCC6,p.E1119Q,c.G3355C,36.1666666666667,True,Andere Alteration,,,,4_FF:chr10:50678651:G
+10,4_FF,chr11,48134485,48134485,T,G,PTPRJ,p.Gln101Pro,c.302A>C,5.2,False,Not called,,,Nicht gecallt,4_FF:chr11:48134485:G
+10,4_FF,chr12,498126,498126,C,G,KDM5A,p.Glu44Asp,c.132G>C,5,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,,4_FF:chr12:498126:G
+10,4_FF,chr17,59937204,59937205,-,T,BRIP1,p.Ser53LysfsTer16,c.157dup,65.8421052631579,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,,4_FF:chr17:59937204:T
+10,4_FF,chr17,59937255,59937255,T,G,BRIP1,p.Leu36Ter,c.107T>G,66.8421052631579,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,,4_FF:chr17:59937255:G
+10,4_FF,chr5,56168830,56168830,C,T,MAP3K1,p.Gln562Ter,c.1684C>T,6,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,,4_FF:chr5:56168830:T
+10,4_FF,chr7,116414934,116414934,C,A,MET,,c.3083-1G>T,75.6842105263158,True,Filter Position (Intron/Genliste/Transkript),,,Variant_Classification: Splice site,4_FF:chr7:116414934:A
+10,4_FF,chr9,27158127,27158127,C,G,TEK,p.Lys117Asn,c.351G>C,37.2380952380952,True,Filter Position (Intron/Genliste/Transkript),,,Variant_Classification: intron,4_FF:chr9:27158127:G
+10,5_FF,chr1,45798286,45798286,C,A,MUTYH,p.Arg214Leu,c.641G>T,9.9,True,Filter Position (Intron/Genliste/Transkript),,,Variant_Classification: intron,5_FF:chr1:45798286:A
+10,5_FF,chr1,120539955,120539955,C,A,NOTCH2,p.Gly139Val,c.416G>T,9.5,True,Not called,,,Nicht gecallt,5_FF:chr1:120539955:A
+10,5_FF,chr11,49175820,49175820,C,A,FOLH1,p.Met616Ile,c.1848G>T,23.05,True,Not called,,,Nicht gecallt,5_FF:chr11:49175820:A
+10,5_FF,chr11,49207253,49207253,C,A,FOLH1,p.Gly265Val,c.794G>T,23.1428571428571,True,Not called,,,Nicht gecallt,5_FF:chr11:49207253:A
+10,5_FF,chr12,56349963,56349963,C,G,PMEL,p.Arg465Ser,c.1395G>C,6.41666666666667,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,,5_FF:chr12:56349963:G
+10,5_FF,chr12,120536740,120536740,C,T,RAB35,,c.353-1G>A,19.8,True,Filter Position (Intron/Genliste/Transkript),,,Variant_Classification: Splice site,5_FF:chr12:120536740:T
+10,5_FF,chr19,18885794,18885794,C,A,CRTC1,p.Gln520Lys,c.1558C>A,15.3,True,Filter Position (Intron/Genliste/Transkript),,,Variant_Classification: intron,5_FF:chr19:18885794:A
+10,5_FF,chr19,55253705,55253705,C,T,KIR2DL3,p.Pro117Leu,c.350C>T,31.8235294117647,True,Not called,,,Nicht gecallt,5_FF:chr19:55253705:T
+10,5_FF,chr19,55295140,55295140,T,A,KIR2DL1,p.Cys308Ser,c.922T>A,33,False,Not called,,,Nicht gecallt,5_FF:chr19:55295140:A
+10,5_FF,chr8,95158195,95158196,C,T,CDH17,p.Gly710Arg,c.2128G>A,5.2,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,,5_FF:chr8:95158195:T
+10,6_FF,chr1,27683952,27683952,T,C,MAP3K6,p.Leu1066Pro,c.3197T>C,6.6,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,,6_FF:chr1:27683952:C
+10,6_FF,chr7,77256129,77256131,-,TA,PTPN12,p.Thr379IlefsTer49,c.1134_1135dup,19.3846153846154,True,Andere Alteration,,,,6_FF:chr7:77256129:TA
+10,6_FF,chr7,77256132,77256132,C,G,PTPN12,p.Thr379Ser,c.1136C>G,19,True,Andere Alteration,,,,6_FF:chr7:77256132:G
+10,6_FF,chr7,77256138,77256138,C,A,PTPN12,p.Trp381Leu,c.1142G>T,19.2666666666667,True,Andere Alteration,,,,6_FF:chr7:77256138:A
+10,6_FF,chr7,151855941,151855942,CC,-,KMT2C,,c.11670+6_11670+7del,6.64285714285714,False,Andere Alteration,,,,6_FF:chr7:151855941:-
+10,6_FF,chr7,151855945,151855980,CACCTGTTTCAAGTGGGTAAACGTGTCAGTGCTAGA,-,KMT2C,,c.11638_11670+3del,8.55555555555556,False,Andere Alteration,,,,6_FF:chr7:151855945:-
+10,6_FF,chr7,151879682,151879682,T,C,KMT2C,,c.5266-3T>C,22.0769230769231,True,Andere Alteration,,,,6_FF:chr7:151879682:C
+10,6_FF,chr7,66460346,66460346,T,A,SBDS,p.Met20Lys,c.59T>A,21.2777777777778,True,Not called,,,Nicht gecallt,6_FF:chr7:66460346:A
+11,3_FF,chr5,35875611,35875611,C,G,IL7R,,c.801-3C>G,36,True,Filter Position (Intron/Genliste/Transkript),,,Splicing -3 (Unser Filter (Intron +/-2)),3_FF:chr5:35875611:G
+11,3_FF,chrX,76938153,76938153,C,G,ATRX,p.His865Gln,c.2595C>G,62.8461538461539,True,Populationsfrequenz,,,Benign laut ClinVar germline?,3_FF:chrX:76938153:G
+11,3_FF,chrX,39911657,39911657,C,A,BCOR,,c.4977-4G>T,45.6,True,Filter Position (Intron/Genliste/Transkript),,,Splicing -4 (Unser Filter (Intron +/-2)),3_FF:chrX:39911657:A
+11,3_FF,chrX,11157535,11157535,C,G,ARHGAP6,p.D791E,c.C2373G,40.8,True,Populationsfrequenz,,,Populationsfilter (16%),3_FF:chrX:11157535:G
+11,4_FF,chr10,50678650,50678650,T,A,ERCC6,p.E1119V,c.A3356T,35.7142857142857,True,Andere Alteration,,,"Zwei aufeinander folgende SNVs auf einem Allel, die eine Aminosäure betreffenen, resultiert in p.Glu1119Leu, ist in unseren Ergebnisse vorhanden.",4_FF:chr10:50678650:A
+11,4_FF,chr10,50678651,50678651,C,G,ERCC6,p.E1119Q,c.G3355C,36.1666666666667,True,Andere Alteration,,,"Zwei aufeinander folgende SNVs auf einem Allel, die eine Aminosäure betreffenen, resultiert in p.Glu1119Leu, ist in unseren Ergebnisse vorhanden.",4_FF:chr10:50678651:G
+11,4_FF,chr11,48134485,48134485,T,G,PTPRJ,p.Gln101Pro,c.302A>C,5.2,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,"Unter 5% (2,5 % ), 4 reads von 160",4_FF:chr11:48134485:G
+11,4_FF,chr12,498126,498126,C,G,KDM5A,p.Glu44Asp,c.132G>C,5,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,Unter 5 % (2.5 %),4_FF:chr12:498126:G
+11,4_FF,chr17,37686940,37686940,C,G,CDK12,p.Val1282Leu,c.3844G>C,3.85714285714286,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,Unter 5 % (3.6 %),4_FF:chr17:37686940:G
+11,5_FF,chr6,117609963,117609963,C,A,ROS1,p.E2246X,c.G6736T,6.22222222222222,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,Unter 5 % (4.3 %),5_FF:chr6:117609963:A
+11,5_FF,chr8,95158195,95158196,C,T,CDH17,p.Gly710Arg,c.2128G>A,5.2,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,Unter 5 % (4.9 %),5_FF:chr8:95158195:T
+11,5_FFPE,chr12,69210726,69210736,GTAATTCTTCA,-,MDM2,,c.308+3_308+13del,9.66666666666667,False,Filter Position (Intron/Genliste/Transkript),,,Splicing +3 (Unser Filter (Intron +/-2)),5_FFPE:chr12:69210726:-
+11,5_FFPE,chr9,80537112,80537112,T,A,GNAQ,p.T96S,c.286A>T,12.4,False,Populationsfrequenz,,,Populationsfilter (4%),5_FFPE:chr9:80537112:A
+11,6_FF,chr1,27683952,27683952,T,C,MAP3K6,p.Leu1066Pro,c.3197T>C,6.6,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,Unter 5 % (2.2 %),6_FF:chr1:27683952:C
+11,6_FF,chr12,21628407,21628407,C,T,RECQL,p.Arg404His,c.1211G>A,3.28571428571429,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,Unter 5 % (1.7 %),6_FF:chr12:21628407:T
+11,6_FF,chr7,151855945,151855980,CACCTGTTTCAAGTGGGTAAACGTGTCAGTGCTAGA,-,KMT2C,,c.11638_11670+3del,8.55555555555556,False,Fehlerhaft gefiltert (z.b. falscher Schwellenwert),,,Fehlerhafter Splice-Filter,6_FF:chr7:151855945:-
+11,6_FF,chr7,151879682,151879682,T,C,KMT2C,,c.5266-3T>C,22.0769230769231,True,Filter Position (Intron/Genliste/Transkript),,,Splicing -3 (Unser Filter (Intron +/-2)),6_FF:chr7:151879682:C
+11,6_FF,chrX,14882933,14882933,T,C,FANCB,p.Ser234Gly,c.700A>G,6,False,Filter calling (VAF / DP / AD / Quality / not PASS),,,"Unter 5% (1,8 %), 3 reads von 158",6_FF:chrX:14882933:C
+11,6_FFPE,chr7,151855945,151855980,CACCTGTTTCAAGTGGGTAAACGTGTCAGTGCTAGA,-,KMT2C,,c.11638_11670+3del,10.1666666666667,False,Fehlerhaft gefiltert (z.b. falscher Schwellenwert),,,Fehlerhafter Splice-Filter,6_FFPE:chr7:151855945:-
+11,6_FFPE,chr7,151879682,151879682,T,C,KMT2C,,c.5266-3T>C,29.4166666666667,True,Filter Position (Intron/Genliste/Transkript),,,Splicing -3 (Unser Filter (Intron +/-2)),6_FFPE:chr7:151879682:C
+12,1_FF,chr17,7578500,7578500,C,T,TP53,p.Gln144Ter,c.430C>T,62.3333333333333,True,Populationsfrequenz,,,gnomad filter,1_FF:chr17:7578500:T
+12,1_FF,chr17,78865532,78865532,C,A,RPTOR,p.Ala666Ser,c.1996G>T,31.7142857142857,True,Populationsfrequenz,,,gnomad filter,1_FF:chr17:78865532:A
+12,2_FF,chr17,5045353,5045353,C,T,USP6,p.Met543Ile,c.1629G>A,32,True,Populationsfrequenz,,,gnomad filter,2_FF:chr17:5045353:T
+12,3_FF,chrX,76938153,76938153,C,G,ATRX,p.His865Gln,c.2595C>G,62.8461538461539,True,Populationsfrequenz,,,gnomad filter,3_FF:chrX:76938153:G
+12,4_FF,chr10,50678650,50678650,TC,AG,ERCC6,p.Glu1119Leu,c.3355_3356delinsCT,32.625,True,Andere Alteration,,,"Sind bei uns die Varianten:Freiburg;4_FF;chr10;50678650;50678650;T;A;ERCC6;p.E1119V;NM_000124.4;c.3356A>T;32.39;71;VUS
+Freiburg;4_FF;chr10;50678651;50678651;C;G;ERCC6;p.E1119Q;NM_000124.4;c.3355G>C;32.39;71;VUS",4_FF:chr10:50678650:AG
+12,4_FF,chr11,48134485,48134485,T,G,PTPRJ,p.Gln101Pro,c.302A>C,5.2,True,Manuell gefiltert,,,Zu wenige Alt Reads,4_FF:chr11:48134485:G
+12,4_FF,chr12,498126,498126,C,G,KDM5A,p.Glu44Asp,c.132G>C,5,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,weak_evidence,4_FF:chr12:498126:G
+12,4_FF,chr19,42791250,42791250,C,T,CIC,p.Glu104Lys,c.310G>A,30.4285714285714,True,Populationsfrequenz,,,gnomad filter,4_FF:chr19:42791250:T
+12,4_FF,chr22,30070871,30070871,C,T,NF2,p.Glu463Lys,c.1387G>A,31.8947368421053,True,Populationsfrequenz,,,gnomad filter,4_FF:chr22:30070871:T
+12,4_FF,chr5,56168830,56168830,C,T,MAP3K1,p.Gln562Ter,c.1684C>T,6,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,weak_evidence,4_FF:chr5:56168830:T
+12,4_FF,chr7,140500256,140500256,C,T,BRAF,p.Glu296Lys,c.886G>A,5.58333333333333,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,nicht in der vcf,4_FF:chr7:140500256:T
+12,4_FF,chr8,57079962,57079962,C,T,PLAG1,p.Asp115Asn,c.343G>A,20.05,True,Populationsfrequenz,,,gnomad filter,4_FF:chr8:57079962:T
+12,5_FF,chr1,45798286,45798286,C,A,MUTYH,p.Arg214Leu,c.641G>T,9.9,True,Manuell gefiltert,,,Zu wenige Alt Reads,5_FF:chr1:45798286:A
+12,5_FF,chr1,120539955,120539955,C,A,NOTCH2,p.Gly139Val,c.416G>T,9.5,True,Manuell gefiltert,,,Zu wenige Alt Reads,5_FF:chr1:120539955:A
+12,5_FF,chr19,55295140,55295140,T,A,KIR2DL1,p.Cys308Ser,c.922T>A,33,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,weak_evidence,5_FF:chr19:55295140:A
+12,5_FF,chr3,47164187,47164187,C,G,SETD2,p.Asp647His,c.1939G>C,5.92307692307692,True,Manuell gefiltert,,,Zu wenige Alt Reads,5_FF:chr3:47164187:G
+12,5_FF,chr4,55156602,55156602,C,A,PDGFRA,p.Lys1001Asn,c.3003G>T,9.17647058823529,True,Manuell gefiltert,,,Zu wenige Alt Reads,5_FF:chr4:55156602:A
+12,5_FF,chr6,117609963,117609963,C,A,ROS1,p.E2246X,c.G6736T,6.22222222222222,True,Manuell gefiltert,,,Zu wenige Alt Reads,5_FF:chr6:117609963:A
+12,5_FF,chr8,95158195,95158196,C,T,CDH17,p.Gly710Arg,c.2128G>A,5.2,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,weak_evidence,5_FF:chr8:95158195:T
+12,5_FFPE,chr1,158590216,158590216,G,-,SPTA1,p.A2054fs,c.6161delC,14.9090909090909,False,Manuell gefiltert,,,Zu wenige Alt Reads,5_FFPE:chr1:158590216:-
+12,5_FFPE,chr11,49175820,49175820,C,A,FOLH1,p.Met616Ile,c.1848G>T,48.9090909090909,True,Manuell gefiltert,,,Zu wenige Reads gesamt,5_FFPE:chr11:49175820:A
+12,5_FFPE,chr15,45007841,45007850,TGAGTATGCC,-,B2M,p.D96fs,c.288_297del,11.2222222222222,False,Manuell gefiltert,,,Zu wenige Alt Reads,5_FFPE:chr15:45007841:-
+12,5_FFPE,chr19,55253705,55253705,C,T,KIR2DL3,p.P117L,c.C350T,43.7272727272727,True,Manuell gefiltert,,,Zu wenige Reads gesamt,5_FFPE:chr19:55253705:T
+12,5_FFPE,chr19,55295140,55295140,T,A,KIR2DL1,p.Gln520Lys,c.922T>A,37.6666666666667,False,Manuell gefiltert,,,Zu wenige Alt Reads,5_FFPE:chr19:55295140:A
+12,5_FFPE,chr2,16085968,16085968,C,T,MYCN,p.Arg382Cys,c.1144C>T,150625,True,Populationsfrequenz,,,gnomad filter,5_FFPE:chr2:16085968:T
+12,5_FFPE,chr5,149514514,149514514,C,T,PDGFRB,p.E144K,c.G430A,7.66666666666667,True,Manuell gefiltert,,,Zu wenige Alt Reads,5_FFPE:chr5:149514514:T
+12,5_FFPE,chr9,80537112,80537112,T,A,GNAQ,p.T96S,c.286A>T,12.4,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,nicht in der vcf,5_FFPE:chr9:80537112:A
+12,5_FFPE,chrX,76829795,76829795,C,G,ATRX,p.Asp2082Glu,c.6246C>G,35.6923076923077,True,Manuell gefiltert,,,Zu wenige  Reads gesamt,5_FFPE:chrX:76829795:G
+12,6_FF,chr1,27683952,27683952,T,C,MAP3K6,p.Leu1066Pro,c.3197T>C,6.6,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,nicht in der vcf,6_FF:chr1:27683952:C
+12,6_FF,chr12,21628407,21628407,C,T,RECQL,p.Arg404His,c.1211G>A,3.28571428571429,True,Populationsfrequenz,,,gnomad filter,6_FF:chr12:21628407:T
+12,6_FF,chr13,32906619,32906618,A,-,BRCA2,p.Ala336GlnfsTer13,c.1005del,8.8125,False,Manuell gefiltert,,,Zu wenige Alt Reads,6_FF:chr13:32906619:-
+12,6_FF,chr16,50784077,50784077,C,A,CYLD,p.Arg156Ser,c.468G>T,9.8421052631579,True,Manuell gefiltert,,,Zu wenige Alt Reads,6_FF:chr16:50784077:A
+12,6_FF,chr17,7579358,7579358,C,A,TP53,p.Arg110Leu,c.329G>T,18,True,Populationsfrequenz,,,gnomad filter,6_FF:chr17:7579358:A
+12,6_FF,chr18,33704497,33704497,T,C,SLC39A6,p.Tyr319Cys,c.956A>G,17.0526315789474,True,Populationsfrequenz,,,gnomad filter,6_FF:chr18:33704497:C
+12,6_FF,chr4,66286263,66286263,C,T,EPHA5,p.Val475Met,c.1423G>A,14.95,True,Manuell gefiltert,,,Zu wenige Alt Reads,6_FF:chr4:66286263:T
+12,6_FF,chrX,14882933,14882933,T,C,FANCB,p.Ser234Gly,c.700A>G,6,False,Manuell gefiltert,,,Zu wenige Alt Reads,6_FF:chrX:14882933:C
+12,6_FFPE,chr1,172628673,172628673,T,A,FASLG,p.Leu111Gln,c.332T>A,8.78571428571429,False,Manuell gefiltert,,,Zu wenige Alt Reads,6_FFPE:chr1:172628673:A
+12,6_FFPE,chr17,7579358,7579358,C,A,TP53,p.Arg110Leu,c.329G>T,18.8333333333333,True,Populationsfrequenz,,,gnomad filter,6_FFPE:chr17:7579358:A
+12,6_FFPE,chr18,33704497,33704497,T,C,SLC39A6,p.Tyr319Cys,c.956A>G,19.2941176470588,True,Manuell gefiltert,,,Zu wenige Alt Reads,6_FFPE:chr18:33704497:C
+12,6_FFPE,chr4,66286263,66286263,C,T,EPHA5,p.Val475Met,c.1423G>A,17.1666666666667,True,Populationsfrequenz,,,gnomad filter,6_FFPE:chr4:66286263:T
+12,6_FFPE,chr7,77256281,77256280,AAATTGGAACG,-,PTPN12,p.Leu430PhefsTer4,c.1290_1300del,7.45454545454545,False,Manuell gefiltert,,,Zu wenige Alt Reads,6_FFPE:chr7:77256281:-
+12,6_FFPE,chr7,151855941,151855942,CC,-,KMT2C,,c.11670+6_11670+7del,7.7,False,Manuell gefiltert,,,Zu wenige Alt Reads,6_FFPE:chr7:151855941:-
+12,6_FFPE,chr7,151855945,151855980,CACCTGTTTCAAGTGGGTAAACGTGTCAGTGCTAGA,-,KMT2C,,c.11638_11670+3del,10.1666666666667,False,Manuell gefiltert,,,Zu wenige Alt Reads,6_FFPE:chr7:151855945:-
+13,2_FF,chr1,27692974,27692974,T,A,MAP3K6,p.Cys39Ser,c.115T>A,31,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),low_normal_depth;weak_evidence,not PASS,,2_FF:chr1:27692974:A
+13,3_FF,chrX,11157535,11157535,C,G,ARHGAP6,p.D791E,c.C2373G,44.5,False,Populationsfrequenz,PASS,vcf:pos;BAM:pos;VEP:pos;PAIN:neg gnomAD:18.51,,3_FF:chrX:11157535:G
+13,3_FF,chrX,39911657,39911657,C,A,BCOR,,c.4977-4G>T,49.5,True,Populationsfrequenz,PASS,"vcf:pos;BAM:pos;VEP:pos;PAIN:neg gnomAD:14,9 %",,3_FF:chrX:39911657:A
+13,4_FF,chr10,50678650,50678650,TC,AG,ERCC6,p.Glu1119Leu,c.3355_3356delinsCT,35.1111111111111,True,Filter Position (Intron/Genliste/Transkript),PASS,vcf:neg;BAM:pos;VEP:neg,,4_FF:chr10:50678650:AG
+13,4_FF,chr10,50678650,50678650,T,A,ERCC6,p.E1119V,c.A3356T,35.7142857142857,True,Filter Position (Intron/Genliste/Transkript),PASS,vcf:pos;BAM:pos;VEP:pos;PAIN:neg - pipeline used MANE Clinical Plus Ref sequences: ERCC6 - NM_001277058.2. This NM-number was not found in the ENSEMBL VEP annotation thus it was not called (MANE NM_000124.4 and another NM_001346440.2 were named instead),,4_FF:chr10:50678650:A
+13,4_FF,chr10,50678651,50678651,C,G,ERCC6,p.E1119Q,c.G3355C,36.1666666666666,True,Filter Position (Intron/Genliste/Transkript),PASS,vcf:pos;BAM:pos;VEP:pos;PAIN:neg - pipeline used MANE Clinical Plus Ref sequences: ERCC6 - NM_001277058.2. This NM-number was not found in the ENSEMBL VEP annotation thus it was not called (MANE NM_000124.4 and another NM_001346440.2 were named instead),,4_FF:chr10:50678651:G
+13,4_FF,chr10,50678893,50678893,C,G,ERCC6,p.Arg1038Thr,c.3113G>C,34.7619047619047,True,Filter Position (Intron/Genliste/Transkript),PASS,vcf:pos;BAM:pos;VEP:pos;PAIN:neg - pipeline used MANE Clinical Plus Ref sequences: ERCC6 - NM_001277058.2. This NM-number was not found in the ENSEMBL VEP annotation thus it was not called (MANE NM_000124.4 and another NM_001346440.2 were named instead),,4_FF:chr10:50678893:G
+13,4_FF,chr12,498126,498126,C,G,KDM5A,p.Glu44Asp,c.132G>C,5,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),weak_evidence,not PASS,,4_FF:chr12:498126:G
+13,4_FF,chr5,56168830,56168830,C,T,MAP3K1,p.Gln562Ter,c.1684C>T,6.7,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),weak_evidence,not PASS,,4_FF:chr5:56168830:T
+13,5_FF,chr1,120539955,120539955,C,A,NOTCH2,p.Gly139Val,c.416G>T,9.5,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),no_reliable_supporting_read,not PASS,,5_FF:chr1:120539955:A
+13,5_FF,chr10,70405322,70405322,T,G,TET1,p.Leu946Val,c.2836T>G,11.1,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),weak_evidence,not PASS,,5_FF:chr10:70405322:G
+13,5_FF,chr12,56349963,56349963,C,G,PMEL,p.Arg465Ser,c.1395G>C,6.76923076923076,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),weak_evidence,not PASS,,5_FF:chr12:56349963:G
+13,5_FF,chr19,55295140,55295140,T,A,KIR2DL1,p.Cys308Ser,c.922T>A,33,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,vcf:neg;BAM:pos;MAPQ:low ,,5_FF:chr19:55295140:A
+13,5_FF,chr6,117609963,117609963,C,A,ROS1,p.E2246X,c.G6736T,7.5,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),weak_evidence,not PASS,,5_FF:chr6:117609963:A
+13,5_FFPE,chr19,55295140,55295140,T,A,KIR2DL1,p.Gln520Lys,c.922T>A,39.2,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,vcf:neg;BAM:pos;MAPQ:low ,,5_FFPE:chr19:55295140:A
+13,5_FFPE,chr9,80537112,80537112,T,A,GNAQ,p.T96S,c.286A>T,12.4,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),non_homref_normal,not PASS,,5_FFPE:chr9:80537112:A
+13,6_FF,chr1,27683952,27683952,T,C,MAP3K6,p.Leu1066Pro,c.3197T>C,6.6,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,vcf:neg;BAM:pos;MAPQ:low ,,6_FF:chr1:27683952:C
+13,6_FF,chrX,14882933,14882933,T,C,FANCB,p.Ser234Gly,c.700A>G,6,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,vcf:neg;BAM:pos;MAPQ:low ,,6_FF:chrX:14882933:C
+14,2_FF,chr1,27692974,27692974,T,A,MAP3K6,p.Cys39Ser,c.115T>A,29.7333333333333,False,Fehlerhaft gefiltert (z.b. falscher Schwellenwert),Falsche Whitelist genutzt,,,2_FF:chr1:27692974:A
+14,2_FF,chr1,1140854,1140854,T,G,TNFRSF18,p.Glu69Ala,c.206A>C,31.4761904761905,False,Fehlerhaft gefiltert (z.b. falscher Schwellenwert),Falsche Whitelist genutzt,,,2_FF:chr1:1140854:G
+14,2_FF,chr6,153043353,153043353,T,C,MYCT1,p.Tyr225His,c.673T>C,29.4761904761905,False,Fehlerhaft gefiltert (z.b. falscher Schwellenwert),Falsche Whitelist genutzt,,,2_FF:chr6:153043353:C
+14,2_FF,chr7,155595635,155595635,C,A,SHH,p.Glu450Ter,c.1348G>T,29.4761904761905,False,Fehlerhaft gefiltert (z.b. falscher Schwellenwert),Falsche Whitelist genutzt,,,2_FF:chr7:155595635:A
+14,3_FF,chrX,11157535,11157535,C,G,ARHGAP6,p.D791E,c.C2373G,40.8,False,Fehlerhaft gefiltert (z.b. falscher Schwellenwert),Falsche Whitelist genutzt,,,3_FF:chrX:11157535:G
+14,4_FF,chr10,50678650,50678650,TC,AG,ERCC6,p.Glu1119Leu,c.3355_3356delinsCT,32.625,False,Andere Alteration,zwei SNVs gecallt,,,4_FF:chr10:50678650:AG
+14,4_FF,chr11,48134485,48134485,T,G,PTPRJ,p.Gln101Pro,c.302A>C,5.2,False,Fehlerhaft gefiltert (z.b. falscher Schwellenwert),Falsche Whitelist genutzt,,,4_FF:chr11:48134485:G
+14,4_FF,chr8,57079962,57079962,C,T,PLAG1,p.Asp115Asn,c.343G>A,20.05,False,Fehlerhaft gefiltert (z.b. falscher Schwellenwert),Falsche Whitelist genutzt,,,4_FF:chr8:57079962:T
+14,5_FF,chr1,45293353,45293353,C,A,PTCH2,p.Gly698Cys,c.2092G>T,16.6190476190476,False,Fehlerhaft gefiltert (z.b. falscher Schwellenwert),Falsche Whitelist genutzt,,,5_FF:chr1:45293353:A
+14,5_FF,chr10,84744988,84744988,C,A,NRG3,p.Ser573Tyr,c.1718C>A,9.21052631578947,False,Fehlerhaft gefiltert (z.b. falscher Schwellenwert),Falsche Whitelist genutzt,,,5_FF:chr10:84744988:A
+14,5_FF,chr12,56349963,56349963,C,G,PMEL,p.Arg465Ser,c.1395G>C,6.41666666666667,False,Fehlerhaft gefiltert (z.b. falscher Schwellenwert),Falsche Whitelist genutzt,,,5_FF:chr12:56349963:G
+14,5_FF,chr19,55295140,55295140,T,A,KIR2DL1,p.Cys308Ser,c.922T>A,33,False,Fehlerhaft gefiltert (z.b. falscher Schwellenwert),Falsche Whitelist genutzt,,,5_FF:chr19:55295140:A
+14,5_FF,chr19,55253705,55253705,C,T,KIR2DL3,p.Pro117Leu,c.350C>T,31.8235294117647,False,Fehlerhaft gefiltert (z.b. falscher Schwellenwert),Falsche Whitelist genutzt,,,5_FF:chr19:55253705:T
+14,5_FF,chr20,23016172,23016172,C,A,SSTR4,p.Ala18Ser,c.52G>T,14.1,False,Fehlerhaft gefiltert (z.b. falscher Schwellenwert),Falsche Whitelist genutzt,,,5_FF:chr20:23016172:A
+14,5_FF,chr6,117609963,117609963,C,A,ROS1,p.E2246X,c.G6736T,6.22222222222222,False,Sonstiges (bitte beschreiben),,,,5_FF:chr6:117609963:A
+14,5_FF,chr8,95158195,95158196,C,T,CDH17,p.Gly710Arg,c.2128G>A,5.2,False,Fehlerhaft gefiltert (z.b. falscher Schwellenwert),Falsche Whitelist genutzt,,,5_FF:chr8:95158195:T
+14,5_FFPE,chr1,45293353,45293353,C,A,PTCH2,p.Gly698Cys,c.2092G>T,28.6111111111111,False,Fehlerhaft gefiltert (z.b. falscher Schwellenwert),Falsche Whitelist genutzt,,,5_FFPE:chr1:45293353:A
+14,5_FFPE,chr1,158590216,158590216,G,-,SPTA1,p.A2054fs,c.6161delC,14.9090909090909,False,Fehlerhaft gefiltert (z.b. falscher Schwellenwert),Falsche Whitelist genutzt,,,5_FFPE:chr1:158590216:-
+14,5_FFPE,chr10,84744988,84744988,C,A,NRG3,p.Ser573Tyr,c.1718C>A,20.9333333333333,False,Fehlerhaft gefiltert (z.b. falscher Schwellenwert),Falsche Whitelist genutzt,,,5_FFPE:chr10:84744988:A
+14,5_FFPE,chr19,55295140,55295140,T,A,KIR2DL1,p.Gln520Lys,c.922T>A,37.6666666666667,False,Fehlerhaft gefiltert (z.b. falscher Schwellenwert),"Falsche Whitelist genutzt, andere AA position",,,5_FFPE:chr19:55295140:A
+14,5_FFPE,chr19,55253705,55253705,C,T,KIR2DL3,p.P117L,c.C350T,43.7272727272727,False,Fehlerhaft gefiltert (z.b. falscher Schwellenwert),Falsche Whitelist genutzt,,,5_FFPE:chr19:55253705:T
+14,5_FFPE,chr20,23016172,23016172,C,A,SSTR4,p.Ala18Ser,c.52G>T,25.1666666666667,False,Fehlerhaft gefiltert (z.b. falscher Schwellenwert),Falsche Whitelist genutzt,,,5_FFPE:chr20:23016172:A
+14,6_FF,chr1,172628673,172628673,T,A,FASLG,p.Leu111Gln,c.332T>A,7.22222222222222,False,Fehlerhaft gefiltert (z.b. falscher Schwellenwert),Falsche Whitelist genutzt,,,6_FF:chr1:172628673:A
+14,6_FF,chr1,27683952,27683952,T,C,MAP3K6,p.Leu1066Pro,c.3197T>C,6.6,False,Fehlerhaft gefiltert (z.b. falscher Schwellenwert),"Falsche Whitelist genutzt, keine missense Variante annotiert",,,6_FF:chr1:27683952:C
+14,6_FF,chr1,158582723,158582723,T,C,SPTA1,p.Thr2340Ala,c.7018A>G,30.3809523809524,False,Fehlerhaft gefiltert (z.b. falscher Schwellenwert),Falsche Whitelist genutzt,,,6_FF:chr1:158582723:C
+14,6_FF,chr12,21628407,21628407,C,T,RECQL,p.Arg404His,c.1211G>A,3.28571428571429,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,,6_FF:chr12:21628407:T
+14,6_FF,chr18,60646365,60646365,C,A,PHLPP1,p.Gly1619Trp,c.4855G>T,16.8421052631579,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),weak evidence?,,,6_FF:chr18:60646365:A
+14,6_FF,chr18,33704497,33704497,T,C,SLC39A6,p.Tyr319Cys,c.956A>G,17.0526315789474,False,Fehlerhaft gefiltert (z.b. falscher Schwellenwert),Falsche Whitelist genutzt,,,6_FF:chr18:33704497:C
+14,6_FF,chr6,146480562,146480562,T,A,GRM1,p.Lys260Ile,c.779A>T,21.65,False,Fehlerhaft gefiltert (z.b. falscher Schwellenwert),Falsche Whitelist genutzt,,,6_FF:chr6:146480562:A
+14,6_FF,chr7,77256129,77256131,-,TA,PTPN12,p.Thr379IlefsTer49,c.1134_1135dup,19.3846153846154,False,Fehlerhaft gefiltert (z.b. falscher Schwellenwert),Falsche Whitelist genutzt,,,6_FF:chr7:77256129:TA
+14,6_FF,chr7,77256132,77256132,C,G,PTPN12,p.Thr379Ser,c.1136C>G,19,False,Fehlerhaft gefiltert (z.b. falscher Schwellenwert),Falsche Whitelist genutzt,,,6_FF:chr7:77256132:G
+14,6_FF,chr7,77256138,77256138,C,A,PTPN12,p.Trp381Leu,c.1142G>T,19.2666666666667,False,Fehlerhaft gefiltert (z.b. falscher Schwellenwert),Falsche Whitelist genutzt,,,6_FF:chr7:77256138:A
+14,6_FF,chr7,77256281,77256280,AAATTGGAACG,-,PTPN12,p.Leu430PhefsTer4,c.1290_1300del,8.58823529411765,False,Fehlerhaft gefiltert (z.b. falscher Schwellenwert),Falsche Whitelist genutzt,,,6_FF:chr7:77256281:-
+14,6_FF,chr7,66460346,66460346,T,A,SBDS,p.Met20Lys,c.59T>A,21.2777777777778,False,Fehlerhaft gefiltert (z.b. falscher Schwellenwert),Falsche Whitelist genutzt,,,6_FF:chr7:66460346:A
+14,6_FF,chrX,14882933,14882933,T,C,FANCB,p.Ser234Gly,c.700A>G,6,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),weak evidence?,,,6_FF:chrX:14882933:C
+14,6_FFPE,chr1,172628673,172628673,T,A,FASLG,p.Leu111Gln,c.332T>A,8.78571428571429,False,Fehlerhaft gefiltert (z.b. falscher Schwellenwert),Falsche Whitelist genutzt,,,6_FFPE:chr1:172628673:A
+14,6_FFPE,chr1,158582723,158582723,T,C,SPTA1,p.Thr2340Ala,c.7018A>G,30.6842105263158,False,Fehlerhaft gefiltert (z.b. falscher Schwellenwert),Falsche Whitelist genutzt,,,6_FFPE:chr1:158582723:C
+14,6_FFPE,chr18,33704497,33704497,T,C,SLC39A6,p.Tyr319Cys,c.956A>G,19.2941176470588,False,Fehlerhaft gefiltert (z.b. falscher Schwellenwert),Falsche Whitelist genutzt,,,6_FFPE:chr18:33704497:C
+14,6_FFPE,chr6,146480562,146480562,T,A,GRM1,p.Lys260Ile,c.779A>T,24.3888888888889,False,Fehlerhaft gefiltert (z.b. falscher Schwellenwert),Falsche Whitelist genutzt,,,6_FFPE:chr6:146480562:A
+14,6_FFPE,chr7,77256129,77256131,-,TA,PTPN12,p.Thr379IlefsTer49,c.1134_1135dup,17.6,False,Fehlerhaft gefiltert (z.b. falscher Schwellenwert),Falsche Whitelist genutzt,,,6_FFPE:chr7:77256129:TA
+14,6_FFPE,chr7,77256132,77256132,C,G,PTPN12,p.Thr379Ser,c.1136C>G,17.5454545454545,False,Fehlerhaft gefiltert (z.b. falscher Schwellenwert),Falsche Whitelist genutzt,,,6_FFPE:chr7:77256132:G
+14,6_FFPE,chr7,77256138,77256138,C,A,PTPN12,p.Trp381Leu,c.1142G>T,17.8461538461538,False,Fehlerhaft gefiltert (z.b. falscher Schwellenwert),Falsche Whitelist genutzt,,,6_FFPE:chr7:77256138:A
+14,6_FFPE,chr7,77256281,77256280,AAATTGGAACG,-,PTPN12,p.Leu430PhefsTer4,c.1290_1300del,7.45454545454545,False,Fehlerhaft gefiltert (z.b. falscher Schwellenwert),Falsche Whitelist genutzt,,,6_FFPE:chr7:77256281:-
+14,6_FFPE,chr7,66460346,66460346,T,A,SBDS,p.Met20Lys,c.59T>A,16,False,Fehlerhaft gefiltert (z.b. falscher Schwellenwert),Falsche Whitelist genutzt,,,6_FFPE:chr7:66460346:A
+16,3_FF,chrX,11157535,11157535,C,G,ARHGAP6,p.D791E,c.C2373G,40.8,True,Populationsfrequenz,,,,3_FF:chrX:11157535:G
+16,3_FF,chrX,39911657,39911657,C,A,BCOR,,c.4977-4G>T,45.6,True,Populationsfrequenz,,,,3_FF:chrX:39911657:A
+16,4_FF,chr10,50678650,50678650,T,A,ERCC6,p.E1119V,c.A3356T,35.7142857142857,True,Andere Alteration,,,Als Dinukleotidvariante statt zweier SNVs berichtet,4_FF:chr10:50678650:A
+16,4_FF,chr10,50678651,50678651,C,G,ERCC6,p.E1119Q,c.G3355C,36.1666666666667,True,Andere Alteration,,,Als Dinukleotidvariante statt zweier SNVs berichtet,4_FF:chr10:50678651:G
+16,4_FF,chr11,48134485,48134485,T,G,PTPRJ,p.Gln101Pro,c.302A>C,5.2,False,Artefaktfilter,,,"Durch SAGE nicht gecallt, 2/171 reads (+1, -1)  in IGV, Read Support Hardfilter",4_FF:chr11:48134485:G
+16,4_FF,chr12,498126,498126,C,G,KDM5A,p.Glu44Asp,c.132G>C,5,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,Unter 5 % VAF,4_FF:chr12:498126:G
+16,4_FF,chr17,37686940,37686940,C,G,CDK12,p.Val1282Leu,c.3844G>C,3.85714285714286,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,Unter 5 % VAF,4_FF:chr17:37686940:G
+16,4_FF,chr7,140500256,140500256,C,T,BRAF,p.Glu296Lys,c.886G>A,5.58333333333333,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,maxGermlineRelRawBaseQual,4_FF:chr7:140500256:T
+16,5_FF,chr10,70405322,70405322,T,G,TET1,p.Leu946Val,c.2836T>G,10.8421052631579,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,maxGermlineRelRawBaseQual,5_FF:chr10:70405322:G
+16,5_FF,chr6,117609963,117609963,C,A,ROS1,p.E2246X,c.G6736T,6.22222222222222,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,Unter 5 % VAF,5_FF:chr6:117609963:A
+16,5_FF,chr8,95158195,95158196,C,T,CDH17,p.Gly710Arg,c.2128G>A,5.2,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,minTumorQual,5_FF:chr8:95158195:T
+16,5_FFPE,chr1,120539955,120539955,C,A,NOTCH2,p.Gly139Val,c.416G>T,19.4375,False,Artefaktfilter,,,"Hoher Anteil an Reads mit MAPQ=0 an besagter Position, SAGE MAPQ Hardfilter",5_FFPE:chr1:120539955:A
+16,5_FFPE,chr1,158590216,158590216,G,-,SPTA1,p.A2054fs,c.6161delC,14.9090909090909,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,minTumorQual,5_FFPE:chr1:158590216:-
+16,5_FFPE,chr10,84744988,84744988,C,A,NRG3,p.Ser573Tyr,c.1718C>A,20.9333333333333,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,minTumorQual,5_FFPE:chr10:84744988:A
+16,5_FFPE,chr11,49175820,49175820,C,A,FOLH1,p.Met616Ile,c.1848G>T,48.9090909090909,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,minTumorQual,5_FFPE:chr11:49175820:A
+16,5_FFPE,chr11,49207253,49207253,C,A,FOLH1,p.Gly265Val,c.794G>T,48.5882352941176,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,minTumorQual,5_FFPE:chr11:49207253:A
+16,5_FFPE,chr12,69210726,69210736,GTAATTCTTCA,-,MDM2,,c.308+3_308+13del,9.66666666666667,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,minTumorQual,5_FFPE:chr12:69210726:-
+16,5_FFPE,chr15,45007841,45007850,TGAGTATGCC,-,B2M,p.D96fs,c.288_297del,11.2222222222222,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,minTumorQual,5_FFPE:chr15:45007841:-
+16,5_FFPE,chr19,55253705,55253705,C,T,KIR2DL3,p.P117L,c.C350T,43.7272727272727,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,minTumorQual,5_FFPE:chr19:55253705:T
+16,5_FFPE,chr2,16085968,16085968,C,T,MYCN,p.Arg382Cys,c.1144C>T,15.0625,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,minTumorQual,5_FFPE:chr2:16085968:T
+16,5_FFPE,chr4,55156602,55156602,C,A,PDGFRA,p.Lys1001Asn,c.3003G>T,15.8235294117647,False,Not called,,,"Durch SAGE nicht gecallt, 4/68 reads (+2, -2) in IGV",5_FFPE:chr4:55156602:A
+16,5_FFPE,chr5,38968044,38968044,C,G,RICTOR,,c.1060+1G>C,15,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,minTumorQual,5_FFPE:chr5:38968044:G
+16,5_FFPE,chr5,149514514,149514514,C,T,PDGFRB,p.E144K,c.G430A,7.66666666666667,True,Not called,,,"Durch SAGE nicht gecallt, 6/128 reads (+3, -3) in IGV",5_FFPE:chr5:149514514:T
+16,5_FFPE,chr9,80537112,80537112,T,A,GNAQ,p.T96S,c.286A>T,12.4,False,Not called,,,"Durch SAGE nicht gecallt, 5/63 reads (+3, -2) in IGV",5_FFPE:chr9:80537112:A
+16,6_FF,chr1,27683952,27683952,T,C,MAP3K6,p.Leu1066Pro,c.3197T>C,6.6,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,minTumorQual,6_FF:chr1:27683952:C
+16,6_FF,chr12,21628407,21628407,C,T,RECQL,p.Arg404His,c.1211G>A,3.28571428571429,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,Unter 5 % VAF,6_FF:chr12:21628407:T
+16,6_FF,chr7,151855945,151855980,CACCTGTTTCAAGTGGGTAAACGTGTCAGTGCTAGA,-,KMT2C,,c.11638_11670+3del,8.55555555555556,False,Andere Alteration,,,Als längeres KMT2C-InDel an Position 151855941 gecallt und berichtet,6_FF:chr7:151855945:-
+16,6_FF,chrX,14882933,14882933,T,C,FANCB,p.Ser234Gly,c.700A>G,6,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,minTumorQual,6_FF:chrX:14882933:C
+16,6_FFPE,chr7,151855945,151855980,CACCTGTTTCAAGTGGGTAAACGTGTCAGTGCTAGA,-,KMT2C,,c.11638_11670+3del,10.1666666666667,False,Andere Alteration,,,Als längeres KMT2C-InDel an Position 151855941 gecallt und berichtet,6_FFPE:chr7:151855945:-
+17,2_FF,chr1,27692974,,T,A,27692974,MAP3K6,c.115T>A,29.7333333333333,True,Filter calling (VAF / DP / AD / Quality / not PASS),,,Tumor DP < 40 (38),2_FF:chr1:27692974:A
+17,2_FF,chr1,243809222,,T,G,243809222,AKT3,c.402T>G,30.6666666666667,True,Incorrectly filtered (e.g. wrong threshold),,,Incorrect MAPQ,2_FF:chr1:243809222:G
+17,2_FF,chrX,66765380,,C,A,66765380,AR,c.392G>T,59.6842105263158,True,Filter calling (VAF / DP / AD / Quality / not PASS),,,Tumor DP < 40 (28),2_FF:chrX:66765380:A
+17,3_FF,chr5,35875611,,C,G,35875611,IL7R,c.801-3C>G,36,True,Not called,,,IMPACT = LOW,3_FF:chr5:35875611:G
+17,3_FF,chrX,39911657,,C,A,39911657,BCOR,c.4977-4G>T,45.6,True,Not called,,,IMPACT = LOW,3_FF:chrX:39911657:A
+17,4_FF,chr10,50678650,,T,A,50678650,ERCC6,c.A3356T,35.7142857142857,True,Other alteration,,,Correctly reported as MNV with variant below,4_FF:chr10:50678650:A
+17,4_FF,chr10,50678651,,C,G,50678651,ERCC6,c.G3355C,36.1666666666667,True,Other alteration,,,Correctly reported as MNV with variant above,4_FF:chr10:50678651:G
+17,4_FF,chr11,48134485,,T,G,48134485,PTPRJ,c.302A>C,5.2,False,Filter calling (VAF / DP / AD / Quality / not PASS),,,Tumor AD < 5 (3),4_FF:chr11:48134485:G
+17,4_FF,chr12,498126,,C,G,498126,KDM5A,c.132G>C,5,False,Not called,,,Not called (Variant depth from BAM: 1/95),4_FF:chr12:498126:G
+17,4_FF,chr5,56168830,,C,T,56168830,MAP3K1,c.1684C>T,6,True,Filter calling (VAF / DP / AD / Quality / not PASS),,,Tumor AD < 5 (4),4_FF:chr5:56168830:T
+17,5_FF,chr1,45798286,,C,A,45798286,MUTYH,c.641G>T,9.9,True,Filter calling (VAF / DP / AD / Quality / not PASS),,,Tumor AD < 5 (3),5_FF:chr1:45798286:A
+17,5_FF,chr10,70405322,,T,G,70405322,TET1,c.2836T>G,10.8421052631579,True,Not called,,,Not called (Variant depth from BAM: 4/136),5_FF:chr10:70405322:G
+17,5_FF,chr12,56349963,,C,G,56349963,PMEL,c.1395G>C,6.41666666666667,True,Filter calling (VAF / DP / AD / Quality / not PASS),,,Tumor AD < 5 (4),5_FF:chr12:56349963:G
+17,5_FF,chr19,55253705,,C,T,55253705,KIR2DL3,c.350C>T,31.8235294117647,True,Filter calling (VAF / DP / AD / Quality / not PASS),,,Tumor DP < 40 (7),5_FF:chr19:55253705:T
+17,5_FF,chr19,55295140,,T,A,55295140,KIR2DL1,c.922T>A,33,False,Not called,,,Not called (Variant depth from BAM: 0/3),5_FF:chr19:55295140:A
+17,5_FF,chr3,47164187,,C,G,47164187,SETD2,c.1939G>C,5.92307692307692,False,Not called,,,Not called (Variant depth from BAM: 2/162),5_FF:chr3:47164187:G
+17,5_FF,chr6,117609963,,C,A,117609963,ROS1,c.G6736T,6.22222222222222,True,Filter calling (VAF / DP / AD / Quality / not PASS),,,Tumor AD < 5 (4),5_FF:chr6:117609963:A
+17,5_FF,chr8,95158195,,C,T,95158196,CDH17,c.2128G>A,5.2,False,Filter calling (VAF / DP / AD / Quality / not PASS),,,Tumor AD < 5 (4),5_FF:chr8:95158195:T
+17,5_FF,chrX,70355063,,C,A,70355063,MED12,c.4985G>T,33.2857142857143,True,Filter calling (VAF / DP / AD / Quality / not PASS),,,Normal DP < 10 (6),5_FF:chrX:70355063:A
+17,5_FFPE,chr11,49175820,,C,A,49175820,FOLH1,c.1848G>T,48.9090909090909,True,Filter calling (VAF / DP / AD / Quality / not PASS),,,Tumor DP < 40 (27),5_FFPE:chr11:49175820:A
+17,5_FFPE,chr15,45007841,,TGAGTATGCC,-,45007850,B2M,c.288_297del,11.2222222222222,False,Incorrectly filtered (e.g. wrong threshold),,,Incorrect MAPQ,5_FFPE:chr15:45007841:-
+17,5_FFPE,chr19,55253705,,C,T,55253705,KIR2DL3,c.C350T,43.7272727272727,True,Filter calling (VAF / DP / AD / Quality / not PASS),,,Tumor DP < 40 (7),5_FFPE:chr19:55253705:T
+17,5_FFPE,chr19,55295140,,T,A,55295140,KIR2DL1,c.922T>A,37.6666666666667,False,Not called,,,Not called (Variant depth from BAM: 1/1),5_FFPE:chr19:55295140:A
+17,5_FFPE,chr5,38968044,,C,G,38968044,RICTOR,c.1060+1G>C,15,True,Filter calling (VAF / DP / AD / Quality / not PASS),,,Tumor AD < 5 (2),5_FFPE:chr5:38968044:G
+17,5_FFPE,chr5,149514514,,C,T,149514514,PDGFRB,c.G430A,7.66666666666667,True,Filter calling (VAF / DP / AD / Quality / not PASS),,,Tumor FFPE VAF < 10% (4.0%),5_FFPE:chr5:149514514:T
+17,5_FFPE,chr9,37015062,,GATCTCCCAGGCAAACATGGTGG,-,37015061,PAX5,c.320_342del,13,False,Filter calling (VAF / DP / AD / Quality / not PASS),,,Tumor FFPE VAF < 10% (4.3%),5_FFPE:chr9:37015062:-
+17,5_FFPE,chr9,80537112,,T,A,80537112,GNAQ,c.286A>T,12.4,False,Not called,,,Not called (Variant depth from BAM: 0/135),5_FFPE:chr9:80537112:A
+17,5_FFPE,chrX,70355063,,C,A,70355063,MED12,c.4985G>T,53.9444444444444,False,Filter calling (VAF / DP / AD / Quality / not PASS),,,Normal DP < 10 (6),5_FFPE:chrX:70355063:A
+17,6_FF,chr1,172628673,,T,A,172628673,FASLG,c.332T>A,7.22222222222222,False,Filter calling (VAF / DP / AD / Quality / not PASS),,,Tumor AD < 5 (3),6_FF:chr1:172628673:A
+17,6_FF,chr1,27683952,,T,C,27683952,MAP3K6,c.3197T>C,6.6,True,Not called,,,Not called (Variant depth from BAM: 6/129),6_FF:chr1:27683952:C
+17,6_FF,chr7,151879682,,T,C,151879682,KMT2C,c.5266-3T>C,22.0769230769231,True,Other,,,IMPACT = LOW,6_FF:chr7:151879682:C
+17,6_FF,chr7,77256129,,-,TA,77256131,PTPN12,c.1134_1135dup,19.3846153846154,True,Other alteration,,,Correctly reported as 77256132:C>TAG,6_FF:chr7:77256129:TA
+17,6_FF,chr7,77256132,,C,G,77256132,PTPN12,c.1136C>G,19,True,Other alteration,,,Correctly reported as 77256132:C>TAG,6_FF:chr7:77256132:G
+17,6_FF,chrX,14882933,,T,C,14882933,FANCB,c.700A>G,6,False,Not called,,,Not called (Variant depth from BAM: 2/118),6_FF:chrX:14882933:C
+17,6_FFPE,chr12,49445085,,C,A,49445085,KMT2D,c.2381G>T,11.3125,True,Not called,,,Not called (Variant depth from BAM: 1/30),6_FFPE:chr12:49445085:A
+17,6_FFPE,chr17,7578461,,C,A,7578461,TP53,c.469G>T,11.2352941176471,True,Filter calling (VAF / DP / AD / Quality / not PASS),,,Tumor FFPE VAF < 10% (9.6%),6_FFPE:chr17:7578461:A
+17,6_FFPE,chr4,66280008,,C,G,66280008,EPHA5,c.1681C>G,18.4117647058824,True,Not called,,,Not called (Variant depth from BAM: 15/145),6_FFPE:chr4:66280008:G
+17,6_FFPE,chr7,77256281,,AAATTGGAACG,-,77256280,PTPN12,c.1290_1300del,7.45454545454545,False,Filter calling (VAF / DP / AD / Quality / not PASS),,,Tumor FFPE VAF < 10% (8.3%),6_FFPE:chr7:77256281:-
+17,6_FFPE,chr7,151855945,,CACCTGTTTCAAGTGGGTAAACGTGTCAGTGCTAGA,-,151855980,KMT2C,c.11638_11670+3del,10.1666666666667,False,Filter calling (VAF / DP / AD / Quality / not PASS),,,Tumor FFPE VAF < 10% (9.8%),6_FFPE:chr7:151855945:-
+17,6_FFPE,chr7,151879682,,T,C,151879682,KMT2C,c.5266-3T>C,29.4166666666667,True,Other,,,IMPACT = LOW,6_FFPE:chr7:151879682:C
+17,6_FFPE,chr7,77256129,,-,TA,77256131,PTPN12,c.1134_1135dup,17.6,True,Other alteration,,,Correctly reported as 77256132:C>TAG,6_FFPE:chr7:77256129:TA
+17,6_FFPE,chr7,77256132,,C,G,77256132,PTPN12,c.1136C>G,17.5454545454545,True,Other alteration,,,Correctly reported as 77256132:C>TAG,6_FFPE:chr7:77256132:G
+18,1_FF,chr13,28964115,28964115,T,C,FLT1,p.Asn596Ser,c.1787A>G,25.95,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,nicht PASS,1_FF:chr13:28964115:C
+18,1_FF,chr17,33680410,33680410,C,T,SLFN11,p.Glu623Lys,c.1867G>A,64.75,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,nicht PASS,1_FF:chr17:33680410:T
+18,2_FF,chr1,243809222,243809222,T,G,AKT3,p.Asp134Glu,c.402T>G,30.6666666666667,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,nicht PASS,2_FF:chr1:243809222:G
+18,2_FF,chr11,119148473,119148473,C,A,CBL,p.Leu338Phe,c.1014G>T,30.952380952381,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,nicht PASS,2_FF:chr11:119148473:A
+18,2_FF,chr13,32913703,32913703,T,A,BRCA2,p.Asp1737Glu,c.5211T>A,31.3,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,nicht PASS,2_FF:chr13:32913703:A
+18,2_FF,chr14,45650901,45650901,T,C,FANCM,p.Ile1460Thr,c.4379T>C,30.6,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,nicht PASS,2_FF:chr14:45650901:C
+18,2_FF,chr17,5045353,5045353,C,T,USP6,p.Met543Ile,c.1629G>A,32,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,nicht PASS,2_FF:chr17:5045353:T
+18,2_FF,chr2,212286757,212286757,T,C,ERBB4,p.Asp980Gly,c.2939A>G,31.2380952380952,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,nicht PASS,2_FF:chr2:212286757:C
+18,2_FF,chr3,89390910,89390910,C,G,EPHA3,p.Pro326Ala,c.976C>G,31.8095238095238,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,nicht PASS,2_FF:chr3:89390910:G
+18,2_FF,chr4,106155361,106155361,T,G,TET2,p.Cys88Gly,c.262T>G,30.7619047619048,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,nicht PASS,2_FF:chr4:106155361:G
+18,2_FF,chr5,112178585,112178585,T,C,APC,p.Ser2432Pro,c.7294T>C,30.65,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,nicht PASS,2_FF:chr5:112178585:C
+18,3_FF,chr5,131915661,131915661,C,T,RAD50,p.Ala220Val,c.659C>T,9.35294117647059,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,nicht PASS,3_FF:chr5:131915661:T
+18,3_FF,chrX,11157535,11157535,C,G,ARHGAP6,p.D791E,c.C2373G,40.8,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,nicht PASS,3_FF:chrX:11157535:G
+18,3_FF,chrX,39911657,39911657,C,A,BCOR,,c.4977-4G>T,45.6,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,nicht nonsynonymous,3_FF:chrX:39911657:A
+18,3_FF,chrX,76938153,76938153,C,G,ATRX,p.His865Gln,c.2595C>G,62.8461538461539,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,nicht PASS,3_FF:chrX:76938153:G
+18,4_FF,chr10,50678650,50678650,TC,AG,ERCC6,p.Glu1119Leu,c.3355_3356delinsCT,32.625,True,Fehlerhaft gefiltert (z.b. falscher Schwellenwert),,,,4_FF:chr10:50678650:AG
+18,4_FF,chr11,48134485,48134485,T,G,PTPRJ,p.Gln101Pro,c.302A>C,5.2,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,nicht PASS,4_FF:chr11:48134485:G
+18,4_FF,chr11,94203750,94203750,C,T,MRE11,p.His302Tyr,c.904C>T,33.7058823529412,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,nicht PASS,4_FF:chr11:94203750:T
+18,4_FF,chr11,108099927,108099927,T,A,ATM,p.Lys70Ter,c.208A>T,47.3,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,nicht PASS,4_FF:chr11:108099927:A
+18,4_FF,chr11,108114737,108114736,T,-,ATM,p.Leu186Ter,c.557del,45.3,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,nicht PASS,4_FF:chr11:108114737:-
+18,4_FF,chr12,498126,498126,C,G,KDM5A,p.Glu44Asp,c.132G>C,5,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,VAF < 5%,4_FF:chr12:498126:G
+18,4_FF,chr17,33434094,33434095,-,T,RAD51D,p.Asn151LysfsTer23,c.452dup,46.15,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,nicht PASS,4_FF:chr17:33434094:T
+18,4_FF,chr17,37686940,37686940,C,G,CDK12,p.Val1282Leu,c.3844G>C,3.85714285714286,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,nicht PASS,4_FF:chr17:37686940:G
+18,4_FF,chr17,56772388,56772388,C,A,RAD51C,p.Ser81Ter,c.242C>A,45.9090909090909,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,nicht PASS,4_FF:chr17:56772388:A
+18,4_FF,chr17,56772479,56772480,-,G,RAD51C,p.Gly114TrpfsTer4,c.338dup,46.5,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,nicht PASS,4_FF:chr17:56772479:G
+18,4_FF,chr2,47690182,47690182,C,T,MSH2,p.Glu467Lys,c.1399G>A,39.8095238095238,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,nicht PASS,4_FF:chr2:47690182:T
+18,4_FF,chr5,56168830,56168830,C,T,MAP3K1,p.Gln562Ter,c.1684C>T,6,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,nicht PASS,4_FF:chr5:56168830:T
+18,4_FF,chr7,140500256,140500256,C,T,BRAF,p.Glu296Lys,c.886G>A,5.58333333333333,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,nicht PASS,4_FF:chr7:140500256:T
+18,4_FF,chrX,133512045,133512045,C,G,PHF6,p.Ser50Cys,c.149C>G,34.45,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,nicht PASS,4_FF:chrX:133512045:G
+18,5_FF,chr10,84744988,84744988,C,A,NRG3,p.Ser573Tyr,c.1718C>A,9.21052631578947,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,nicht PASS,5_FF:chr10:84744988:A
+18,5_FF,chr12,56349963,56349963,C,G,PMEL,p.Arg465Ser,c.1395G>C,6.41666666666667,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,VAF < 5%,5_FF:chr12:56349963:G
+18,5_FF,chr19,55295140,55295140,T,A,KIR2DL1,p.Cys308Ser,c.922T>A,33,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,nicht PASS,5_FF:chr19:55295140:A
+18,5_FF,chr2,25497820,25497820,C,A,DNMT3A,p.Trp210Leu,c.629G>T,18.1904761904762,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,nicht PASS,5_FF:chr2:25497820:A
+18,5_FF,chr3,47164187,47164187,C,G,SETD2,p.Asp647His,c.1939G>C,5.92307692307692,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,nicht PASS,5_FF:chr3:47164187:G
+18,5_FF,chr4,55156602,55156602,C,A,PDGFRA,p.Lys1001Asn,c.3003G>T,9.17647058823529,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,nicht PASS,5_FF:chr4:55156602:A
+18,5_FF,chr6,117609963,117609963,C,A,ROS1,p.E2246X,c.G6736T,6.22222222222222,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,nicht PASS,5_FF:chr6:117609963:A
+18,5_FF,chr8,95158195,95158196,C,T,CDH17,p.Gly710Arg,c.2128G>A,5.2,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,nicht PASS,5_FF:chr8:95158195:T
+18,5_FFPE,chr1,158590216,158590216,G,-,SPTA1,p.A2054fs,c.6161delC,14.9090909090909,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,nicht PASS,5_FFPE:chr1:158590216:-
+18,5_FFPE,chr10,84744988,84744988,C,A,NRG3,p.Ser573Tyr,c.1718C>A,20.9333333333333,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,nicht PASS,5_FFPE:chr10:84744988:A
+18,5_FFPE,chr11,49175820,49175820,C,A,FOLH1,p.Met616Ile,c.1848G>T,48.9090909090909,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,nicht PASS,5_FFPE:chr11:49175820:A
+18,5_FFPE,chr12,69210726,69210736,GTAATTCTTCA,-,MDM2,,c.308+3_308+13del,9.66666666666667,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,nicht PASS,5_FFPE:chr12:69210726:-
+18,5_FFPE,chr15,45007841,45007850,TGAGTATGCC,-,B2M,p.D96fs,c.288_297del,11.2222222222222,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,nicht PASS,5_FFPE:chr15:45007841:-
+18,5_FFPE,chr19,55253705,55253705,C,T,KIR2DL3,p.P117L,c.C350T,43.7272727272727,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,nicht PASS,5_FFPE:chr19:55253705:T
+18,5_FFPE,chr19,55295140,55295140,T,A,KIR2DL1,p.Gln520Lys,c.922T>A,37.6666666666667,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,nicht PASS,5_FFPE:chr19:55295140:A
+18,5_FFPE,chr4,55156602,55156602,C,A,PDGFRA,p.Lys1001Asn,c.3003G>T,15.8235294117647,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,nicht PASS,5_FFPE:chr4:55156602:A
+18,5_FFPE,chr5,38968044,38968044,C,G,RICTOR,,c.1060+1G>C,15,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,nicht PASS,5_FFPE:chr5:38968044:G
+18,5_FFPE,chr6,117609963,117609963,C,A,ROS1,p.Glu2246Ter,c.6736G>T,36.1666666666667,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,nicht PASS,5_FFPE:chr6:117609963:A
+18,5_FFPE,chr9,37015062,37015061,GATCTCCCAGGCAAACATGGTGG,-,PAX5,p.Pro107GlnfsTer11,c.320_342del,13,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,nicht PASS,5_FFPE:chr9:37015062:-
+18,5_FFPE,chr9,80537112,80537112,T,A,GNAQ,p.T96S,c.286A>T,12.4,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,nicht PASS,5_FFPE:chr9:80537112:A
+18,5_FFPE,chrX,76829795,76829795,C,G,ATRX,p.Asp2082Glu,c.6246C>G,35.6923076923077,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,VAF < 5%,5_FFPE:chrX:76829795:G
+18,6_FF,chr1,27683952,27683952,T,C,MAP3K6,p.Leu1066Pro,c.3197T>C,6.6,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,nicht PASS,6_FF:chr1:27683952:C
+18,6_FF,chr1,156844191,156844190,G,-,NTRK1,,c.1195+1del,27.1176470588235,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,nicht PASS,6_FF:chr1:156844191:-
+18,6_FF,chr12,21628407,21628407,C,T,RECQL,p.Arg404His,c.1211G>A,3.28571428571429,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,nicht PASS,6_FF:chr12:21628407:T
+18,6_FF,chr12,49445085,49445085,C,A,KMT2D,p.Gly794Val,c.2381G>T,9.875,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,nicht PASS,6_FF:chr12:49445085:A
+18,6_FF,chr13,32906619,32906618,A,-,BRCA2,p.Ala336GlnfsTer13,c.1005del,8.8125,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,nicht PASS,6_FF:chr13:32906619:-
+18,6_FF,chr4,66280008,66280008,C,G,EPHA5,p.Pro561Ala,c.1681C>G,15.7,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,nicht PASS,6_FF:chr4:66280008:G
+18,6_FF,chr7,66460346,66460346,T,A,SBDS,p.Met20Lys,c.59T>A,21.2777777777778,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,VAF < 5%,6_FF:chr7:66460346:A
+18,6_FF,chr7,151855941,151855942,CC,-,KMT2C,,c.11670+6_11670+7del,6.64285714285714,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,nicht PASS,6_FF:chr7:151855941:-
+18,6_FF,chr7,151855945,151855980,CACCTGTTTCAAGTGGGTAAACGTGTCAGTGCTAGA,-,KMT2C,,c.11638_11670+3del,8.55555555555556,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,nicht PASS,6_FF:chr7:151855945:-
+18,6_FF,chrX,14882933,14882933,T,C,FANCB,p.Ser234Gly,c.700A>G,6,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,nicht PASS,6_FF:chrX:14882933:C
+18,6_FFPE,chr1,156844191,156844190,G,-,NTRK1,,c.1195+1del,26.2,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,nicht PASS,6_FFPE:chr1:156844191:-
+18,6_FFPE,chr12,49445085,49445085,C,A,KMT2D,p.Gly794Val,c.2381G>T,11.3125,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,nicht PASS,6_FFPE:chr12:49445085:A
+18,6_FFPE,chr4,66280008,66280008,C,G,EPHA5,p.Pro561Ala,c.1681C>G,18.4117647058824,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,nicht PASS,6_FFPE:chr4:66280008:G
+18,6_FFPE,chr5,112175282,112175282,T,A,APC,p.Arg1331Ter,c.3991A>T,24,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,nicht PASS,6_FFPE:chr5:112175282:A
+18,6_FFPE,chr7,66460346,66460346,T,A,SBDS,p.Met20Lys,c.59T>A,16,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,VAF < 5%,6_FFPE:chr7:66460346:A
+18,6_FFPE,chr7,77256129,77256131,-,TA,PTPN12,p.Thr379IlefsTer49,c.1134_1135dup,17.6,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,nicht PASS,6_FFPE:chr7:77256129:TA
+18,6_FFPE,chr7,77256132,77256132,C,G,PTPN12,p.Thr379Ser,c.1136C>G,17.5454545454545,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,nicht PASS,6_FFPE:chr7:77256132:G
+18,6_FFPE,chr7,77256281,77256280,AAATTGGAACG,-,PTPN12,p.Leu430PhefsTer4,c.1290_1300del,7.45454545454545,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,nicht PASS,6_FFPE:chr7:77256281:-
+18,6_FFPE,chr7,151855941,151855942,CC,-,KMT2C,,c.11670+6_11670+7del,7.7,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,nicht PASS,6_FFPE:chr7:151855941:-
+18,6_FFPE,chr7,151855945,151855980,CACCTGTTTCAAGTGGGTAAACGTGTCAGTGCTAGA,-,KMT2C,,c.11638_11670+3del,10.1666666666667,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,nicht PASS,6_FFPE:chr7:151855945:-
+19,2_FF,chrX,66765380,66765380,C,A,AR,p.Cys131Phe,c.392G>T,59.6842105263158,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,Variante mit niedrigen Empirical Variant Score und deshalb nicht berichtet,2_FF:chrX:66765380:A
+19,3_FF,chr5,35875611,35875611,C,G,IL7R,,c.801-3C>G,36,True,Fehlerhaft gefiltert (z.b. falscher Schwellenwert),,,Splice Varianten wurden generell ausgeschlossen; die Variante wurde mit einer VAF von 38% gefunden,3_FF:chr5:35875611:G
+19,3_FF,chrX,11157535,11157535,C,G,ARHGAP6,p.D791E,c.C2373G,40.8,True,Not called,,,"Variante nicht von Mutect2 erkannt, jedoch von Strelka2, unserem Fallback Algorithmus",3_FF:chrX:11157535:G
+19,3_FF,chrX,39911657,39911657,C,A,BCOR,,c.4977-4G>T,45.6,True,Not called,,,"Variante nicht von Mutect2 erkannt, jedoch von Strelka2, unserem Fallback Algorithmus",3_FF:chrX:39911657:A
+19,4_FF,chr10,50678650,50678650,T,A,ERCC6,p.E1119V,c.A3356T,35.7142857142857,True,Andere Alteration,,,"Wurde als DNP gecallt (TC->AG), AA jedoch p.E1119L",4_FF:chr10:50678650:A
+19,4_FF,chr10,50678651,50678651,C,G,ERCC6,p.E1119Q,c.G3355C,36.1666666666667,True,Andere Alteration,,,"Wurde als DNP gecallt (TC->AG), AA jedoch p.E1119L",4_FF:chr10:50678651:G
+19,4_FF,chr11,48134485,48134485,T,G,PTPRJ,p.Gln101Pro,c.302A>C,5.2,False,Not called,,,Variante nicht erkannt,4_FF:chr11:48134485:G
+19,4_FF,chr17,59937204,59937205,-,T,BRIP1,p.Ser53LysfsTer16,c.157dup,65.8421052631579,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,Variant gefiltert (clustered_events),4_FF:chr17:59937204:T
+19,4_FF,chr17,59937255,59937255,T,G,BRIP1,p.Leu36Ter,c.107T>G,66.8421052631579,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,Variant gefiltert (clustered_events),4_FF:chr17:59937255:G
+19,4_FF,chr7,140500256,140500256,C,T,BRAF,p.Glu296Lys,c.886G>A,5.58333333333333,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,Variante gefiltert (strand_bias),4_FF:chr7:140500256:T
+19,5_FF,chr4,55156602,55156602,C,A,PDGFRA,p.Lys1001Asn,c.3003G>T,9.17647058823529,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,Variant gefiltert (orientation),5_FF:chr4:55156602:A
+19,5_FF,chr6,117609963,117609963,C,A,ROS1,p.E2246X,c.G6736T,6.22222222222222,False,Not called,,,Variante nicht erkannt,5_FF:chr6:117609963:A
+19,5_FF,chr8,95158195,95158196,C,T,CDH17,p.Gly710Arg,c.2128G>A,5.2,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,Variante gefiltert (strand_bias),5_FF:chr8:95158195:T
+19,5_FFPE,chr1,45293353,45293353,C,A,PTCH2,p.Gly698Cys,c.2092G>T,28.6111111111111,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,Variante mit niedrigen Empirical Variant Score und deshalb nicht berichtet,5_FFPE:chr1:45293353:A
+19,5_FFPE,chr12,120536740,120536740,C,T,RAB35,,c.353-1G>A,39.8333333333333,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,Variante gefiltert (weak_evidence),5_FFPE:chr12:120536740:T
+19,5_FFPE,chr15,45007841,45007850,TGAGTATGCC,-,B2M,p.D96fs,c.288_297del,11.2222222222222,False,Not called,,,Variante nicht erkannt,5_FFPE:chr15:45007841:-
+19,5_FFPE,chr2,16085968,16085968,C,T,MYCN,p.Arg382Cys,c.1144C>T,15.0625,False,Not called,,,Variante nicht erkannt,5_FFPE:chr2:16085968:T
+19,5_FFPE,chr5,38968044,38968044,C,G,RICTOR,,c.1060+1G>C,15,False,Not called,,,Variante nicht erkannt,5_FFPE:chr5:38968044:G
+19,5_FFPE,chr5,149514514,149514514,C,T,PDGFRB,p.E144K,c.G430A,7.66666666666667,False,Not called,,,Variante nicht erkannt,5_FFPE:chr5:149514514:T
+19,5_FFPE,chr6,117609963,117609963,C,A,ROS1,p.Glu2246Ter,c.6736G>T,36.1666666666667,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,Variante gefiltert (weak_evidence),5_FFPE:chr6:117609963:A
+19,5_FFPE,chr7,55273146,55273146,T,G,EGFR,p.Trp1157Gly,c.3469T>G,18.4736842105263,False,Not called,,,Variante nicht erkannt,5_FFPE:chr7:55273146:G
+19,5_FFPE,chr9,80537112,80537112,T,A,GNAQ,p.T96S,c.286A>T,12.4,False,Not called,,,Variante nicht erkannt,5_FFPE:chr9:80537112:A
+19,6_FF,chr1,27683952,27683952,T,C,MAP3K6,p.Leu1066Pro,c.3197T>C,6.6,False,Not called,,,Variante nicht erkannt,6_FF:chr1:27683952:C
+19,6_FF,chr18,60646365,60646365,C,A,PHLPP1,p.Gly1619Trp,c.4855G>T,16.8421052631579,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,Variante gefiltert (strand_bias),6_FF:chr18:60646365:A
+19,6_FF,chr7,151855941,151855942,CC,-,KMT2C,,c.11670+6_11670+7del,6.64285714285714,False,Andere Alteration,,,c.11638_11670+3del,6_FF:chr7:151855941:-
+19,6_FF,chr7,151879682,151879682,T,C,KMT2C,,c.5266-3T>C,22.0769230769231,True,Fehlerhaft gefiltert (z.b. falscher Schwellenwert),,,Splice Varianten wurden generell ausgeschlossen; die Variante wurde mit einer VAF von 14% gefunden,6_FF:chr7:151879682:C
+19,6_FF,chr7,77256129,77256131,-,TA,PTPN12,p.Thr379IlefsTer49,c.1134_1135dup,19.3846153846154,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,Variante gefiltert (clustered_events;haplotype),6_FF:chr7:77256129:TA
+19,6_FF,chr7,77256132,77256132,C,G,PTPN12,p.Thr379Ser,c.1136C>G,19,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,Variante gefiltert (clustered_events;haplotype),6_FF:chr7:77256132:G
+19,6_FF,chr7,77256138,77256138,C,A,PTPN12,p.Trp381Leu,c.1142G>T,19.2666666666667,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,Variante gefiltert (clustered_events;haplotype),6_FF:chr7:77256138:A
+19,6_FFPE,chr7,151855941,151855942,CC,-,KMT2C,,c.11670+6_11670+7del,7.7,False,Andere Alteration,,,c.11638_11670+3del,6_FFPE:chr7:151855941:-
+19,6_FFPE,chr7,151879682,151879682,T,C,KMT2C,,c.5266-3T>C,29.4166666666667,True,Fehlerhaft gefiltert (z.b. falscher Schwellenwert),,,Splice Varianten wurden generell ausgeschlossen; die Variante wurde mit einer VAF von 35% gefunden,6_FFPE:chr7:151879682:C
+19,6_FFPE,chr7,77256129,77256131,-,TA,PTPN12,p.Thr379IlefsTer49,c.1134_1135dup,17.6,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,Variante gefiltert (clustered_events;haplotype),6_FFPE:chr7:77256129:TA
+19,6_FFPE,chr7,77256132,77256132,C,G,PTPN12,p.Thr379Ser,c.1136C>G,17.5454545454545,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,Variante gefiltert (clustered_events;haplotype),6_FFPE:chr7:77256132:G
+19,6_FFPE,chr7,77256138,77256138,C,A,PTPN12,p.Trp381Leu,c.1142G>T,17.8461538461538,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,Variante gefiltert (clustered_events;haplotype),6_FFPE:chr7:77256138:A
+20,1_FF,chr17,33680410,33680410,C,T,SLFN11,p.Glu623Lys,c.1867G>A,64.75,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,VCF Filters: weak_evidence,1_FF:chr17:33680410:T
+20,3_FF,chrX,11157535,11157535,C,G,ARHGAP6,p.D791E,c.C2373G,40.8,True,Populationsfrequenz,,,"e-1 (gnomAD), benigne",3_FF:chrX:11157535:G
+20,3_FF,chrX,39911657,39911657,C,A,BCOR,,c.4977-4G>T,45.6,False,Populationsfrequenz,,,"e-1 (gnomAD), benigne",3_FF:chrX:39911657:A
+20,3_FF,chrX,76938153,76938153,C,G,ATRX,p.His865Gln,c.2595C>G,62.8461538461539,False,Populationsfrequenz,,,"e-3 (gnomAD), benigne",3_FF:chrX:76938153:G
+20,4_FF,chr10,50678650,50678650,TC,AG,ERCC6,p.Glu1119Leu,c.3355_3356delinsCT,32.625,True,Andere Alteration,,,Andere Annotation (zwei Substitutionen an gleiche Position übermittelt),4_FF:chr10:50678650:AG
+20,4_FF,chr11,48134485,48134485,T,G,PTPRJ,p.Gln101Pro,c.302A>C,5.2,False,Not called,,,"im IGV gefunden, geringe Abdeckung in dem Bereich",4_FF:chr11:48134485:G
+20,4_FF,chr12,498126,498126,C,G,KDM5A,p.Glu44Asp,c.132G>C,5,False,Not called,,,"im IGV gefunden, geringe Abdeckung in dem Bereich",4_FF:chr12:498126:G
+20,4_FF,chr17,37686940,37686940,C,G,CDK12,p.Val1282Leu,c.3844G>C,3.85714285714286,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,VCF Filters: weak_evidence,4_FF:chr17:37686940:G
+20,4_FF,chr22,30070871,30070871,C,T,NF2,p.Glu463Lys,c.1387G>A,31.8947368421053,True,Populationsfrequenz,,,"e-4 (gnomAD), benigne/likely benigne",4_FF:chr22:30070871:T
+20,4_FF,chr5,56168830,56168830,C,T,MAP3K1,p.Gln562Ter,c.1684C>T,6,False,Not called,,,"im IGV gefunden, geringe Abdeckung in dem Bereich",4_FF:chr5:56168830:T
+20,4_FF,chr7,140500256,140500256,C,T,BRAF,p.Glu296Lys,c.886G>A,5.58333333333333,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,"Allelfrequenz unter 5 % (4.8 %), daher nicht berichtet",4_FF:chr7:140500256:T
+20,5_FF,chr1,120539955,120539955,C,A,NOTCH2,p.Gly139Val,c.416G>T,9.5,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,VCF Filters: weak_evidence,5_FF:chr1:120539955:A
+20,5_FF,chr19,55295140,55295140,T,A,KIR2DL1,p.Cys308Ser,c.922T>A,33,False,Fehlerhaft gefiltert (z.b. falscher Schwellenwert),,,"Softwarefehler, fehlerhaftes Alignment",5_FF:chr19:55295140:A
+20,5_FF,chr3,47164187,47164187,C,G,SETD2,p.Asp647His,c.1939G>C,5.92307692307692,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,VCF Filters: weak_evidence,5_FF:chr3:47164187:G
+20,5_FF,chr5,149497212,149497212,C,A,PDGFRB,p.Gly1036Cys,c.3106G>T,12.3333333333333,True,Manuell gefiltert,,,Fehler bei der Übermittlung (übertragungsfehler),5_FF:chr5:149497212:A
+20,5_FF,chr8,95158195,95158196,C,T,CDH17,p.Gly710Arg,c.2128G>A,5.2,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,VCF Filters: weak_evidence,5_FF:chr8:95158195:T
+20,6_FF,chr1,27683952,27683952,T,C,MAP3K6,p.Leu1066Pro,c.3197T>C,6.6,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,AF <5%,6_FF:chr1:27683952:C
+20,6_FF,chr12,21628407,21628407,C,T,RECQL,p.Arg404His,c.1211G>A,3.28571428571429,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,VCF Filters: weak_evidence,6_FF:chr12:21628407:T
+20,6_FF,chrX,14882933,14882933,T,C,FANCB,p.Ser234Gly,c.700A>G,6,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,"AF <5% und weitere Substitutionen an dieer Position, keine valide Aussage möglich",6_FF:chrX:14882933:C
+21,3_FF,chrX,11157535,11157535,C,G,ARHGAP6,p.D791E,c.C2373G,40.8,True,Populationsfrequenz,,,GnomAD>5%,3_FF:chrX:11157535:G
+21,3_FF,chrX,39911657,39911657,C,A,BCOR,,c.4977-4G>T,45.6,True,Populationsfrequenz,,,GnomAD>5%,3_FF:chrX:39911657:A
+21,4_FF,chr10,50678650,50678650,TC,AG,ERCC6,p.Glu1119Leu,c.3355_3356delinsCT,32.625,True,Not called,,,"SNVs reportet, nicht MNV",4_FF:chr10:50678650:AG
+21,4_FF,chr11,48134485,48134485,T,G,PTPRJ,p.Gln101Pro,c.302A>C,5.2,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,VAF<5%,4_FF:chr11:48134485:G
+21,4_FF,chr12,498126,498126,C,G,KDM5A,p.Glu44Asp,c.132G>C,5,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,VAF<5%,4_FF:chr12:498126:G
+21,4_FF,chr17,37686940,37686940,C,G,CDK12,p.Val1282Leu,c.3844G>C,3.85714285714286,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,Nicht PASS,4_FF:chr17:37686940:G
+21,4_FF,chr5,56168830,56168830,C,T,MAP3K1,p.Gln562Ter,c.1684C>T,6,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,Nicht PASS,4_FF:chr5:56168830:T
+21,5_FF,chr1,120539955,120539955,C,A,NOTCH2,p.Gly139Val,c.416G>T,9.5,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,Nicht PASS,5_FF:chr1:120539955:A
+21,5_FF,chr19,55295140,55295140,T,A,KIR2DL1,p.Cys308Ser,c.922T>A,33,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,Nicht PASS,5_FF:chr19:55295140:A
+21,5_FF,chr8,95158195,95158196,C,T,CDH17,p.Gly710Arg,c.2128G>A,5.2,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,Nicht PASS,5_FF:chr8:95158195:T
+21,5_FFPE,chr1,120539955,120539955,C,A,NOTCH2,p.Gly139Val,c.416G>T,19.4375,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,Nicht PASS,5_FFPE:chr1:120539955:A
+21,5_FFPE,chr10,84744988,84744988,C,A,NRG3,p.Ser573Tyr,c.1718C>A,20.9333333333333,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,DP<50,5_FFPE:chr10:84744988:A
+21,5_FFPE,chr11,49175820,49175820,C,A,FOLH1,p.Met616Ile,c.1848G>T,48.9090909090909,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,DP<50,5_FFPE:chr11:49175820:A
+21,5_FFPE,chr11,49207253,49207253,C,A,FOLH1,p.Gly265Val,c.794G>T,48.5882352941176,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,DP<50,5_FFPE:chr11:49207253:A
+21,5_FFPE,chr15,45007841,45007850,TGAGTATGCC,-,B2M,p.D96fs,c.288_297del,11.2222222222222,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,Nicht PASS,5_FFPE:chr15:45007841:-
+21,5_FFPE,chr16,68862194,68862194,C,A,CDH1,p.Gly761Val,c.2282G>T,38.1764705882353,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,DP<50,5_FFPE:chr16:68862194:A
+21,5_FFPE,chr19,55295140,55295140,T,A,KIR2DL1,p.Gln520Lys,c.922T>A,37.6666666666667,False,Not called,,,Nicht im Pile-up,5_FFPE:chr19:55295140:A
+21,5_FFPE,chr5,38968044,38968044,C,G,RICTOR,,c.1060+1G>C,15,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,DP<50,5_FFPE:chr5:38968044:G
+21,5_FFPE,chr6,117609963,117609963,C,A,ROS1,p.Glu2246Ter,c.6736G>T,36.1666666666667,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,DP<50,5_FFPE:chr6:117609963:A
+21,5_FFPE,chrX,70355063,70355063,C,A,MED12,p.Gly1662Val,c.4985G>T,53.9444444444444,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,DP<50,5_FFPE:chrX:70355063:A
+21,5_FFPE,chrX,76829795,76829795,C,G,ATRX,p.Asp2082Glu,c.6246C>G,35.6923076923077,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,DP<50,5_FFPE:chrX:76829795:G
+21,6_FF,chr1,27683952,27683952,T,C,MAP3K6,p.Leu1066Pro,c.3197T>C,6.6,False,Not called,,,Nicht im Pile-up,6_FF:chr1:27683952:C
+21,6_FF,chr12,21628407,21628407,C,T,RECQL,p.Arg404His,c.1211G>A,3.28571428571429,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,Nicht PASS,6_FF:chr12:21628407:T
+21,6_FF,chrX,14882933,14882933,T,C,FANCB,p.Ser234Gly,c.700A>G,6,True,Not called,,,Nicht im Pile-up,6_FF:chrX:14882933:C
+21,6_FFPE,chr7,151855941,151855942,CC,-,KMT2C,,c.11670+6_11670+7del,7.7,False,Not called,,,Nicht im Pile-up,6_FFPE:chr7:151855941:-
+22,2_FF,chr1,27692974,27692974,T,A,MAP3K6,p.Cys39Ser,c.115T>A,29.7333333333333,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),"21 reads, 8xT",chr1:27366483-27366483,Not called. AF 38% (21 Reads 8 with variant). Dragen germline callability threshold has a default of 5 - normal depth is 3. ,2_FF:chr1:27692974:A
+22,3_FF,chrX,11157535,11157535,C,G,ARHGAP6,p.D791E,c.C2373G,40.8,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),"58 reads, 33xC, deph-nor 8x",chrX:11139415-11139415,filtered: weak-evidence - AF 53%; low normal depth (8),3_FF:chrX:11157535:G
+22,4_FF,chr10,50678650,50678650,TC,AG,ERCC6,p.Glu1119Leu,c.3355_3356delinsCT,32.625,True,Andere Alteration,Varianten in trans zusammen berichtet c.3355_3356delinsCT; pGlu1119Leu,chr10:49470604-49470604,Called! As single variants (handled by hand in GSvar and probably not correctly when generating results tables),4_FF:chr10:50678650:AG
+22,4_FF,chr10,50678651,50678651,C,G,ERCC6,p.E1119Q,c.G3355C,36.1666666666667,True,Andere Alteration,Varianten in trans zusammen berichtet c.3355_3356delinsCT; pGlu1119Leu,chr10:49470605-49470605,was removed in GSvar as Artefact as it is part of the TC->AG Variant,4_FF:chr10:50678651:G
+22,4_FF,chr11,48134485,48134485,T,G,PTPRJ,p.Gln101Pro,c.302A>C,5.2,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),VAF 2.0,chr11:48112933-48112933,"filtered: weak-evidence,freq-tum - AF 2% (5/281)",4_FF:chr11:48134485:G
+22,4_FF,chr12,498126,498126,C,G,KDM5A,p.Glu44Asp,c.132G>C,5,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),VAF 2.1,chr12:388960-388960,Not called. AF 2% (4/184),4_FF:chr12:498126:G
+22,4_FF,chr17,37686940,37686940,C,G,CDK12,p.Val1282Leu,c.3844G>C,3.85714285714286,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),"VAF 4, 2153 reads",chr17:39530687-39530687,"filtered: feq-tum, AF 4.1% (80/2153)",4_FF:chr17:37686940:G
+22,4_FF,chr5,56168830,56168830,C,T,MAP3K1,p.Gln562Ter,c.1684C>T,6,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),VAF 4.9,chr5:56873003-56873003,"filtered: weak-evidence,freq-tum - AF 2.8%",4_FF:chr5:56168830:T
+22,4_FF,chr7,140500256,140500256,C,T,BRAF,p.Glu296Lys,c.886G>A,5.58333333333333,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),VAF 4.6,chr7:140800456-140800456,"filtered: weak-evidence,freq-tum - AF 4.8%",4_FF:chr7:140500256:T
+22,5_FF,chr1,120539955,120539955,C,A,NOTCH2,p.Gly139Val,c.416G>T,9.5,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),"VAF 3, 107 reads",chr1:119997332-119997332,not called. AF < 3% (3/104),5_FF:chr1:120539955:A
+22,5_FF,chr20,23016172,23016172,C,A,SSTR4,p.Ala18Ser,c.52G>T,14.1,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),"64 reads, 8xT, deph-nor 7x",chr20:23035535-23035535,filtered: weak-evidence - AF 13%; low normal depth (5),5_FF:chr20:23016172:A
+22,5_FF,chr3,47164187,47164187,C,G,SETD2,p.Asp647His,c.1939G>C,5.92307692307692,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),"VAF 3, 106 reads",chr3:47122697-47122697,not called. AF < 3% (3/106),5_FF:chr3:47164187:G
+22,5_FFPE,chr20,23016172,23016172,C,A,SSTR4,p.Ala18Ser,c.52G>T,25.1666666666667,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),"VAF 29, deph-nor 7x",chr20:23035535-23035535,filtered: weak-evidence - AF 25%; low normal depth (5),5_FFPE:chr20:23016172:A
+22,5_FFPE,chr5,38968044,38968044,C,G,RICTOR,,c.1060+1G>C,15,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),"VAF 7, deph-nor 17x",chr5:38967942-38967942,filtered: weak-evidence - AF 7.7%; low normal depth (13),5_FFPE:chr5:38968044:G
+22,5_FFPE,chr5,149514514,149514514,C,T,PDGFRB,p.E144K,c.G430A,7.66666666666667,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),"VAF 2, 365 reads",chr5:150134951-150134951,not called. AF 1% (5/364),5_FFPE:chr5:149514514:T
+22,6_FF,chr12,21628407,21628407,C,T,RECQL,p.Arg404His,c.1211G>A,3.28571428571429,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),"VAF 4, 193 reads",chr12:21475473-21475473,"filtered: weak-evidence,freq-tum - AF 4%",6_FF:chr12:21628407:T
+22,6_FF,chr12,49445085,49445085,C,A,KMT2D,p.Gly794Val,c.2381G>T,9.875,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),"VAF 1, 280 reads",chr12:49051302-49051302,not called. AF 5% (6/117),6_FF:chr12:49445085:A
+22,6_FF,chr16,50784077,50784077,C,A,CYLD,p.Arg156Ser,c.468G>T,9.8421052631579,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),0 von 230 reads,"chr16:50,750,146-50,750,185",filtered: weak-evidence - AF 5%,6_FF:chr16:50784077:A
+22,6_FF,chr7,151855941,151855942,CC,-,KMT2C,,c.11670+6_11670+7del,6.64285714285714,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),"VAF 6, deph-nor 14",chr7:152158856-152158857,filtered: weak-evidence - AF 6%,6_FF:chr7:151855941:-
+22,6_FF,chr7,151855945,151855980,CACCTGTTTCAAGTGGGTAAACGTGTCAGTGCTAGA,-,KMT2C,,c.11638_11670+3del,8.55555555555556,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),"VAF 6, deph-nor 15",chr7:152158860-152158895,filtered: weak-evidence - AF 6%,6_FF:chr7:151855945:-
+22,6_FFPE,chr1,172628673,172628673,T,A,FASLG,p.Leu111Gln,c.332T>A,8.78571428571429,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),"VAK 1, 150 reads",chr1:172659533-172659533,not called. AF < 1% (1/150),6_FFPE:chr1:172628673:A
+22,6_FFPE,chr17,7578461,7578461,C,A,TP53,p.Val157Phe,c.469G>T,11.2352941176471,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),"VAF 4, 70 reads",chr17:7675143-7675143,"filtered: feq-tum, AF 4.3% (5/107)",6_FFPE:chr17:7578461:A
+22,6_FFPE,chr7,151855941,151855942,CC,-,KMT2C,,c.11670+6_11670+7del,7.7,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),deph-nor,chr7:152158856-152158857,"filtered: weak-evidence,freq-tum - AF 3.4%; low depth normal (14)",6_FFPE:chr7:151855941:-
+22,6_FFPE,chr7,151855945,151855980,CACCTGTTTCAAGTGGGTAAACGTGTCAGTGCTAGA,-,KMT2C,,c.11638_11670+3del,10.1666666666667,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),deph-nor,chr7:152158860-152158895,"filtered: weak-evidence,freq-tum - AF 3%; low depth normal (16)",6_FFPE:chr7:151855945:-
+23,3_FF,chrX,11157535,11157535,C,G,ARHGAP6,p.D791E,c.C2373G,40.8,True,Populationsfrequenz,,,MAF set to 0.025,3_FF:chrX:11157535:G
+23,3_FF,chrX,39911657,39911657,C,A,BCOR,,c.4977-4G>T,45.6,True,Populationsfrequenz,,,MAF set to 0.025,3_FF:chrX:39911657:A
+23,4_FF,chr10,50678650,50678650,TC,AG,ERCC6,p.Glu1119Leu,c.3355_3356delinsCT,32.625,True,Andere Alteration,,,Falsche Annotation der genetischen Veränderung. Jede Nukleotid-Deletion wurde als eigenständige Mutation annotiert ,4_FF:chr10:50678650:AG
+23,4_FF,chr11,48134485,48134485,T,G,PTPRJ,p.Gln101Pro,c.302A>C,5.2,False,Not called,,,Nicht in der VCF Datei.,4_FF:chr11:48134485:G
+23,4_FF,chr5,56168830,56168830,C,T,MAP3K1,p.Gln562Ter,c.1684C>T,6,False,Not called,,,Nicht in der VCF Datei.,4_FF:chr5:56168830:T
+23,4_FF,chr7,140500256,140500256,C,T,BRAF,p.Glu296Lys,c.886G>A,5.58333333333333,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,FILTER: weak_evidence.,4_FF:chr7:140500256:T
+23,5_FF,chr19,55295140,55295140,T,A,KIR2DL1,p.Cys308Ser,c.922T>A,33,False,Not called,,,Nicht in der VCF Datei. Im Bereich der Alteration wurde keine ausreichende Sequenzierungstiefe erreicht  ,5_FF:chr19:55295140:A
+23,5_FF,chr8,95158195,95158196,C,T,CDH17,p.Gly710Arg,c.2128G>A,5.2,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,FILTER: weak_evidence.,5_FF:chr8:95158195:T
+23,5_FFPE,chr11,49175820,49175820,C,A,FOLH1,p.Met616Ile,c.1848G>T,48.9090909090909,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,FILTER: weak_evidence.,5_FFPE:chr11:49175820:A
+23,5_FFPE,chr19,55295140,55295140,T,A,KIR2DL1,p.Gln520Lys,c.922T>A,37.6666666666667,False,Not called,,,Nicht in der VCF Datei.,5_FFPE:chr19:55295140:A
+23,5_FFPE,chr6,117609963,117609963,C,A,ROS1,p.Glu2246Ter,c.6736G>T,36.1666666666667,False,Not called,,,Nicht in der VCF Datei.,5_FFPE:chr6:117609963:A
+23,6_FF,chr12,49445085,49445085,C,A,KMT2D,p.Gly794Val,c.2381G>T,9.875,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,FILTER: weak_evidence.,6_FF:chr12:49445085:A
+23,6_FFPE,chr1,172628673,172628673,T,A,FASLG,p.Leu111Gln,c.332T>A,8.78571428571429,False,Not called,,,Nicht in der VCF Datei.,6_FFPE:chr1:172628673:A
+24,4_FF,chr10,50678650,50678650,TC,AG,ERCC6,p.Glu1119Leu,c.3355_3356delinsCT,32.625,True,Andere Alteration,,,Variante ist im IGV mit 37% zu sehen (4-FF-tag),4_FF:chr10:50678650:AG
+24,4_FF,chr11,48134485,48134485,T,G,PTPRJ,p.Gln101Pro,c.302A>C,5.2,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,nur 1 Read (4-FF-tag),4_FF:chr11:48134485:G
+24,4_FF,chr12,498126,498126,C,G,KDM5A,p.Glu44Asp,c.132G>C,5,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,"VAF=3%, 7 Reads (4-FF-tag)",4_FF:chr12:498126:G
+24,4_FF,chr17,37686940,37686940,C,G,CDK12,p.Val1282Leu,c.3844G>C,3.85714285714286,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,"VAF=4%, 46 Reads, eigentlich valide (4-FF-tag)",4_FF:chr17:37686940:G
+24,4_FF,chr5,56168830,56168830,C,T,MAP3K1,p.Gln562Ter,c.1684C>T,6,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,"VAF=2%, 4 Reads (4-FF-tag)",4_FF:chr5:56168830:T
+24,4_FF,chr7,140500256,140500256,C,T,BRAF,p.Glu296Lys,c.886G>A,5.58333333333333,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,"VAF=3%, 8 Reads (4-FF-tag)",4_FF:chr7:140500256:T
+24,5_FF,chr12,56349963,56349963,C,G,PMEL,p.Arg465Ser,c.1395G>C,6.41666666666667,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,"VAF=4%, 8 Reads (5-FF-tag)",5_FF:chr12:56349963:G
+24,5_FF,chr19,55295140,55295140,T,A,KIR2DL1,p.Cys308Ser,c.922T>A,33,False,Artefaktfilter,,,Multimapper Reads (5-FF-tag),5_FF:chr19:55295140:A
+24,5_FF,chr4,55156602,55156602,C,A,PDGFRA,p.Lys1001Asn,c.3003G>T,9.17647058823529,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,"Variante ist im IGV mit 5% (11 Reads) zu sehen, valide (5-FF-tag)",5_FF:chr4:55156602:A
+24,5_FF,chr6,117609963,117609963,C,A,ROS1,p.E2246X,c.G6736T,6.22222222222222,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,"VAF=2%, 3 Reads (5-FF-tag)",5_FF:chr6:117609963:A
+24,5_FF,chr7,55273146,55273146,T,G,EGFR,p.Trp1157Gly,c.3469T>G,9.85714285714286,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,"Variante ist im IGV mit 5% (9 Reads) zu sehen, valide (5-FF-tag)",5_FF:chr7:55273146:G
+24,5_FF,chr8,95158195,95158196,C,T,CDH17,p.Gly710Arg,c.2128G>A,5.2,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,"VAF=4%, 9 Reads (5-FF-tag)",5_FF:chr8:95158195:T
+24,5_FFPE,chr19,55295140,55295140,T,A,KIR2DL1,p.Gln520Lys,c.922T>A,37.6666666666667,False,Artefaktfilter,,,Multimapper Reads (5-FFPE-tag),5_FFPE:chr19:55295140:A
+24,5_FFPE,chr5,149514514,149514514,C,T,PDGFRB,p.E144K,c.G430A,7.666666666666667,True,Fehlerhaft gefiltert (z.b. falscher Schwellenwert),"Variante ist im IGV mit 5% (22 Reads) zu sehen, valide (5-FFPE-tag) / Hatte keine Bewertung",,,
+24,5_FFPE,chr9,80537112,80537112,T,A,GNAQ,p.T96S,c.286A>T,12.4,False,Keimbahn,,,"VAF=6%, 6 Reads (5-FFPE-tag)",5_FFPE:chr9:80537112:A
+24,6_FF,chr1,27683952,27683952,T,C,MAP3K6,p.Leu1066Pro,c.3197T>C,6.6,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,"VAF=4%, 8 Reads (6-FF-tag)",6_FF:chr1:27683952:C
+24,6_FF,chr1,172628673,172628673,T,A,FASLG,p.Leu111Gln,c.332T>A,7.22222222222222,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,"VAF=4%, 9 Reads (6-FF-tag)",6_FF:chr1:172628673:A
+24,6_FF,chr12,21628407,21628407,C,T,RECQL,p.Arg404His,c.1211G>A,3.28571428571429,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,"VAF=6%, 38 Reads, davon aber manche mit schlecher Qualität und 4 Reads auch in der KB (6-FF-tag)",6_FF:chr12:21628407:T
+25,2_FF,chr1,27692974,27692974,T,A,MAP3K6,p.Cys39Ser,c.115T>A,29.7333333333333,False,Not called,,,nicht gecallt,2_FF:chr1:27692974:A
+25,3_FF,chrX,11157535,11157535,C,G,ARHGAP6,p.Asp791Glu,c.2373C>G,40.8,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,depth-nor (Abdeckung normal  zu gering),3_FF:chrX:11157535:G
+25,3_FF,chrX,76938153,76938153,C,G,ATRX,p.His865Gln,c.2595C>G,62.8461538461539,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,depth-nor (Abdeckung normal  zu gering),3_FF:chrX:76938153:G
+25,4_FF,chr10,50678650,50678650,TC,AG,ERCC6,p.Glu1119Leu,c.3355_3356delinsCT,32.625,True,Not called,,,nicht gecallt,4_FF:chr10:50678650:AG
+25,4_FF,chr11,48134485,48134485,T,G,PTPRJ,p.Gln101Pro,c.302A>C,5.2,True,Not called,,,nicht gecallt,4_FF:chr11:48134485:G
+25,4_FF,chr17,37686940,37686940,C,G,CDK12,p.Val1282Leu,c.3844G>C,3.85714285714286,False,Not called,,,nicht gecallt,4_FF:chr17:37686940:G
+25,5_FFPE,chr1,158590216,158590216,G,-,SPTA1,p.Ala2054fs,c.6161delC,14.9090909090909,False,Not called,,,nicht gecallt,5_FFPE:chr1:158590216:-
+25,5_FFPE,chr11,49175820,49175820,C,A,FOLH1,p.Met616Ile,c.1848G>T,48.9090909090909,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,depth-tum (Abdeckung Tumor zu gering),5_FFPE:chr11:49175820:A
+25,5_FFPE,chr12,69210726,69210736,GTAATTCTTCA,-,MDM2,,c.308+3_308+13del,9.66666666666667,False,Not called,,,nicht gecallt,5_FFPE:chr12:69210726:-
+25,5_FFPE,chr15,45007841,45007850,TGAGTATGCC,-,B2M,p.Asp96fs,c.288_297del,11.2222222222222,False,Not called,,,nicht gecallt,5_FFPE:chr15:45007841:-
+25,5_FFPE,chr16,68862194,68862194,C,A,CDH1,p.Gly761Val,c.2282G>T,38.1764705882353,True,Not called,,,nicht gecallt,5_FFPE:chr16:68862194:A
+25,5_FFPE,chr5,38968044,38968044,C,G,RICTOR,,c.1060+1G>C,15,False,Not called,,,nicht gecallt,5_FFPE:chr5:38968044:G
+25,5_FFPE,chr6,117609963,117609963,C,A,ROS1,p.Glu2246Ter,c.6736G>T,36.1666666666667,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,depth-tum (Abdeckung Tumor zu gering),5_FFPE:chr6:117609963:A
+25,5_FFPE,chr9,37015062,37015061,GATCTCCCAGGCAAACATGGTGG,-,PAX5,p.Pro107GlnfsTer11,c.320_342del,13,False,Not called,,,nicht gecallt,5_FFPE:chr9:37015062:-
+25,5_FFPE,chr9,80537112,80537112,T,A,GNAQ,p.Thr96Ser,c.286A>T,12.4,False,Not called,,,nicht gecallt,5_FFPE:chr9:80537112:A
+25,5_FFPE,chrX,76829795,76829795,C,G,ATRX,p.Asp2082Glu,c.6246C>G,35.6923076923077,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,depth-tum (Abdeckung Tumor zu gering),5_FFPE:chrX:76829795:G
+26,3_FF,chrX,11157535,11157535,C,G,ARHGAP6,p.D791E,c.C2373G,40.8,True,Fehlerhaft gefiltert (z.b. falscher Schwellenwert),,,,3_FF:chrX:11157535:G
+26,3_FF,chrX,39911657,39911657,C,A,BCOR,,c.4977-4G>T,45.6,True,Filter Position (Intron/Genliste/Transkript),,,,3_FF:chrX:39911657:A
+26,3_FF,chrX,76938153,76938153,C,G,ATRX,p.His865Gln,c.2595C>G,62.8461538461539,True,Manuell gefiltert,,,,3_FF:chrX:76938153:G
+26,4_FF,chr10,50678650,50678650,T,A,ERCC6,p.E1119V,c.A3356T,35.7142857142857,True,Andere Alteration,,,,4_FF:chr10:50678650:A
+26,4_FF,chr10,50678651,50678651,C,G,ERCC6,p.E1119Q,c.G3355C,36.1666666666667,True,Andere Alteration,,,,4_FF:chr10:50678651:G
+26,4_FF,chr11,48134485,48134485,T,G,PTPRJ,p.Gln101Pro,c.302A>C,5.2,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,bei uns mit 3% VAF unter dem Grenzwert,4_FF:chr11:48134485:G
+26,4_FF,chr11,94203750,94203750,C,T,MRE11,p.His302Tyr,c.904C>T,33.7058823529412,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,,4_FF:chr11:94203750:T
+26,4_FF,chr12,498126,498126,C,G,KDM5A,p.Glu44Asp,c.132G>C,5,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,bei uns mit 3% VAF unter dem Grenzwert,4_FF:chr12:498126:G
+26,4_FF,chr17,37686940,37686940,C,G,CDK12,p.Val1282Leu,c.3844G>C,3.85714285714286,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,bei uns mit 4% VAF unter dem Grenzwert,4_FF:chr17:37686940:G
+26,4_FF,chr5,56168830,56168830,C,T,MAP3K1,p.Gln562Ter,c.1684C>T,6,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,"bei uns mit 4% VAF unter dem Grenzwert, nur 7 counts",4_FF:chr5:56168830:T
+26,4_FF,chr7,140500256,140500256,C,T,BRAF,p.Glu296Lys,c.886G>A,5.58333333333333,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,bei uns mit 4% VAF unter dem Grenzwert,4_FF:chr7:140500256:T
+26,5_FF,chr1,120539955,120539955,C,A,NOTCH2,p.Gly139Val,c.416G>T,9.5,True,Manuell gefiltert,,,,5_FF:chr1:120539955:A
+26,5_FF,chr12,56349963,56349963,C,G,PMEL,p.Arg465Ser,c.1395G>C,6.41666666666667,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,"bei uns mit 3% VAF unter dem Grenzwert, nur 7 counts",5_FF:chr12:56349963:G
+26,5_FF,chr19,55253705,55253705,C,T,KIR2DL3,p.Pro117Leu,c.350C>T,31.8235294117647,True,Fehlerhaft gefiltert (z.b. falscher Schwellenwert),,,,5_FF:chr19:55253705:T
+26,5_FF,chr19,55295140,55295140,T,A,KIR2DL1,p.Cys308Ser,c.922T>A,33,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,"Nur mit 25X Lesetiefe, Variante mit 3X",5_FF:chr19:55295140:A
+26,5_FFPE,chr1,120539955,120539955,C,A,NOTCH2,p.Gly139Val,c.416G>T,19.4375,True,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,,5_FFPE:chr1:120539955:A
+26,5_FFPE,chr19,55253705,55253705,C,T,KIR2DL3,p.P117L,c.C350T,43.7272727272727,True,Artefaktfilter,,,,5_FFPE:chr19:55253705:T
+26,5_FFPE,chr19,55295140,55295140,T,A,KIR2DL1,p.Gln520Lys,c.922T>A,37.6666666666667,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,,5_FFPE:chr19:55295140:A
+26,5_FFPE,chr9,80537112,80537112,T,A,GNAQ,p.T96S,c.286A>T,12.4,False,Manuell gefiltert,,,,5_FFPE:chr9:80537112:A
+26,5_FFPE,chrX,76829795,76829795,C,G,ATRX,p.Asp2082Glu,c.6246C>G,35.6923076923077,False,Artefaktfilter,,,,5_FFPE:chrX:76829795:G
+26,6_FF,chr1,27683952,27683952,T,C,MAP3K6,p.Leu1066Pro,c.3197T>C,6.6,True,Not called,,,Alteration wurde nicht detektiert bei guter Lesetiefe.,6_FF:chr1:27683952:C
+26,6_FF,chr12,21628407,21628407,C,T,RECQL,p.Arg404His,c.1211G>A,3.28571428571429,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,bei uns mit 3% VAF unter dem Grenzwert,6_FF:chr12:21628407:T
+26,6_FF,chr7,77256281,77256280,AAATTGGAACG,-,PTPN12,p.Leu430PhefsTer4,c.1290_1300del,8.58823529411765,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,bei uns mit ca. 4% VAF unter dem Grenzwert,6_FF:chr7:77256281:-
+26,6_FF,chr7,151879682,151879682,T,C,KMT2C,,c.5266-3T>C,22.0769230769231,True,Filter Position (Intron/Genliste/Transkript),,,Wir reportieren Varianten in den Spleißgrenzen nur im Bereich +/- 2,6_FF:chr7:151879682:C
+26,6_FF,chrX,14882933,14882933,T,C,FANCB,p.Ser234Gly,c.700A>G,6,False,Filter Calling (VAF/DP/AD/Quality/nicht PASS),,,"bei uns mit 3% VAF unter dem Grenzwert, Variante mit 6 counts",6_FF:chrX:14882933:C
+26,6_FFPE,chr7,151879682,151879682,T,C,KMT2C,,c.5266-3T>C,29.4166666666667,True,Filter Position (Intron/Genliste/Transkript),,,Wir reportieren Varianten in den Spleißgrenzen nur im Bereich +/- 2,6_FFPE:chr7:151879682:C

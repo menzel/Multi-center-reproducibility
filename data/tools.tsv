@@ -1,0 +1,53 @@
+Standort	ID	Mapping genome (before Liftover)	Aligner	Variantcaller somatic	Variantcaller somatic parameter	VAF threshold	Basequality somatic	Coverage threshold somatic	Annotation somatic	Variantcaller SV	Variantcaller parameter SV	VAF threshold SV	Referencegenome SV	Variantcaller Germline	Variantcaller parameter Germline	VAF threshold Germline	Basequality Germline	Coverage threshold Germline	Annotation Germline	CNV Tool	CNV parameter	TMB Coverage	TMB Counting	TMB VAF threshold	TMB Region coverage (if a applicable)	TMB Cutoff	MSI Tool	MSI Tool mit cutoff	MSI parameter	MSI Cutoff	HRD Segmentation	HRD Segmentation parameter	HRD Scoring tool	HRD tool Scoring parameter	HRD Cutoff	Mutsig Tool	Mutsig Parameter	Version MutSigs	HLA-Caller	Neoepitope Tool	Neoepitope Algorithms
+17	17	hg38	bwa mem	Mutect2 and VarDict		0.05	20	40	VEP	Manta			hg38							Sequenza		40	SNV + INDEL	0.1			MSIsensor-pro	MSIsensor-pro ()	-c 5		Sequenza		scarHRD			SigProfilerAssignment	"context_type=""96"""	COSMIC Version 3.4			
+4	4	hg19	BWA	Mutect2 (gatk4-4.4.0) & Strelka (v2.9.10)		0.035		20	VEP	Manta			hg19	DeepVariant (v1.1.0)		0.035		20	VEP	Sequenza		100	SNV + INDEL	0.035	100	10	MSIsensor-pro	MSIsensor-pro (0.1)	-b 10 -z 5 -c 20	0.1	Sequenza		scarHRD		42	SigProfilerExtractor	"minimum_signatures=1	 maximum_signatures=10	 nmf_replicates=300	 nmf_init=’random’"	COSMIC Version 3.4	Nf-core Hlatyping (v.2.0)		
+18	18	hg19	DRAGEN	DRAGEN	default	0.05			 CLC / ANNOVAR	DRAGEN		default	hg19							DRAGEN			SNV + INDEL	0.05			DRAGEN	DRAGEN ()	default		DRAGEN		DRAGEN			SigProfilerExtractor		COSMIC Version 3.4			
+12	12	hg19	DRAGEN	Illumina DRAGEN Variantcaller		min 5 alternative reads/ min 20 read depth			Illumina Nirvana	Illumina DRAGEN Variantcaller										DRAGEN		50		0.05			DRAGEN	DRAGEN ()			DRAGEN		DRAGEN			SigProfilerExtractor		COSMIC Version 3.4	HLA-LA Version 1.0.4		
+23	23	hg19	DRAGEN	DRAGEN					VEP	Manta			hg19							DRAGEN		100	SNV+INDEL	0.025	100	10	DRAGEN	DRAGEN (0.1)	--msi-coverage-threshold 30	0.1	ASCAT		scarHRD		42	SigProfilerExtractor					
+2	2	hg19	DRAGEN	DRAGEN	--vc-callability-tumor-thres 20 	0.05		50 – 200	VEP	Manta			hg19	DRAGEN	--vc-callability-tumor-thres 20 	0.035 / 0.05		50 – 200	VEP	Sequenza		100	SNV + INDEL	0.035	100	10	MSIsensor-pro	MSIsensor-pro (0.1)	-c 20	0.1	Sequenza		scarHRD		42	FitMS			Optitype	pVacSeq	"NetMHC-3.0	 NetHCIIpan	 …"
+1	1	hg19	BWA	Mutect2/Strelka2		0.035			VEP	Manta			hg19							Sequenza				0.035			MSIsensor-pro	MSIsensor-pro ()	-c 20		Sequenza		scarHRD		42	FitMs					
+21	21	hg38	DRAGEN	DRAGEN	--vc-systematic-noise-method max	0.05		>=50	"NIRVANA	 Illumina Connected Insights"	DRAGEN			hg38	Emedgene (Illumina DRAGEN)					Emedgene	DRAGEN	--cnv-somatic-enable-lower-ploidy-limit true	50	SNV + INDEL	0.05	50	10	DRAGEN	DRAGEN (0.1)	--msi-coverage-threshold 60 	0.1	DRAGEN		DRAGEN		42	SigProfilerAssignment	"genome_build=""GRCh38"""	COSMIC v3.4.	-	-	
+11	11	hg19	BWA	"MuTect2	 Strelka"	"pass	 alt reads >= 5	 exonic missense and nonsense variants as well as splicing variants (+2) "	0.05			VEP	Delly	"pass	 paired and split support	 clinically relevant fusion"		hg19	"GATK4	 MuTect2	 Strelka"	"pass	 alt reads >= 5	 exonic missense and nonsense variants as well as splicing variants (+10) "	0.05			VEP	Sequenza			SNV + INDEL	0.1		10	MSIsensor-pro	MSIsensor-pro ()	-c 15		Sequenza		scarHRD		42	YAPSA		v3	Optitype		
+22	22	hg38	DRAGEN	DRAGEN	"--vc-min-base-qual 15	 --vc-min-read-qual 1"	0.05	15	"20	 min 3 alt reads"	megSAP	Manta			hg38	DRAGEN	"--vc-min-base-qual 15	 --vc-min-read-qual 1"	0 / 0.05	15	20	megSAP	clinCNV	-lengthS 9 -scoreS 1500 -filterStep2 -clonePenalty 10000		SNV + INDEL	0.05	20	10	MSIsensor-pro	MSIsensor-pro (0.1)		0.1	ClinCNV		scarHRD		42	SigProfilerExtractor		3.4	hla-genotyper		
+3	3	gatk GRCh38/hg38	bwa-mem2	gatk Mutect2		0.05			"Ensembl VEP	 OncoKB Annotator"	Manta			gatk GRCh38/hg38							Sequenza	window 200	30	SNV + INDEL	0.05			MSIsensor-pro	MSIsensor-pro ()			Sequenza		scarHRD			SigProfilerExtractor					
+16	16	hg19	bwa-mem2	SAGE	default	0.05	30	5	VEP	GRIDSS	default		hg19	DRAGEN	default parameters	0.05	10	none	KGGSeq	PURPLE	default	5	SNV + INDEL	0.05		NA da nicht validiert	msisensor2	msisensor2 ()	default	NA da nicht validiert	PURPLE	default	scarHRD	default	NA da nicht validiert	SigProfilerAssignment	default	COSMIC v3.4.	LILAC		
+24	24	hg19	DRAGEN	DRAGEN	--vc-callability-tumor-thres 20 	0.05		50 – 200	VEP	Manta			DRAGEN	--vc-callability-tumor-thres 20 	0.035 / 0.05			50 – 200	VEP	Sequenza	100		SNV + INDEL	0.035	100	10	MSIsensor-pro	MSIsensor-pro (0.1)	-c 20	0.1	Sequenza		scarHRD		42	FitMS			Optitype	pVacSeq	"NetMHC-3.0	 NetHCIIpan	 …"
+19	19	hg38	BWA	GATK:Mutect2	nfcore::sarek default	0.02		10	VEP	Manta	nfcore::sarek default		hg38	GATK:HaplotypeCaller	nfcore::sarek default	0.3		10	VEP	ASCAT	nfcore::sarek default	10	"SNV	 indels"	0.02			MSIsensor-pro	MSIsensor-pro (0.1)	nfcore::sarek default	0.1	ASCAT		scarHRD		42	YAPSA			Optitype		
+7	7	hg19 1000 genomes version+PhiX	"bwa mem version 0.7.15	 duplicate marking sambamba version 0.6.5 (https://github.com/DKFZ-ODCF/AlignmentAndQCWorkflows)"	"samtools+bfctools version 0.1.19 for SNV (https://github.com/DKFZ-ODCF/SNVCallingWorkflow)	 Platypus version 0.8.1.1 for INDEL (https://github.com/DKFZ-ODCF/IndelCallingWorkflow)"	"SNV: samtools mpileup -REI -q 30 -ug	 bcftools view -vcgN -p 2.0; INDEL: --genIndels=1 --minFlank=0 --countOnlyExactIndelMatches=1"	effectively 0.05	"30 for SNV	 default for INDEL"	>10	"Annovar November 2014 for SNV	 February 2016 for INDEL	 Gencode19 annotation"	Sophia (https://github.com/DKFZ-ODCF/sophia)			hg19 1000 genomes version+PhiX	Platypus version 0.8.1.1	--genSNPs=1 --genIndels=1 --minFlank=0 --countOnlyExactIndelMatches=1	ALT counts > 3		>10	VEP	ACEseq			SNV + INDEL	0.05		5 (nonsilent SNVs + INDELS in coding regions of Gencode19/size of coding region (35.334619 Mbp))	MSIsensor	MSIsensor (0.04)	-c 15	0.04	ACEseq		ACEseq			YAPSA	 --wordLength 3 --commonCutoff 0.06	1.28.0	Optitype		
+9	9	hg19	DRAGEN	DRAGEN	--vc-enable-orientation-bias-filter true/false based on FFPE/FF –vc-systematic-noise WGS_hg19_v2.0.0_systematic_noise.snv.bed.gz	0.05	20	"DP 10	 AD 3"	VEP	DRAGEN		0.05	hg19	DP 5						DRAGEN		--cnv-use-somatic-vc-baf true --cnv-use-somatic-vc-vaf true	SNV + INDEL	0.05		10	MSIsensor-pro	MSIsensor-pro (0.2)		0.2	DRAGEN		DRAGEN			SigProfilerExtractor	"minimum_signatures=1	 maximum_signatures=5"	5.2.0	DRAGEN		
+26	26	hg19	bwa-mem2	Mutect2	 --min-mapping-quality 10 --min-base-quality 20	0.05	10	20 - 200 	VEP	Manta	default	 -	hg19	bcftools mpileup	 -m 2 --max-depth 1000 -L 10000 -Q 20 -q 10	0.05	20	20 - 200 	VEP	sequenza	 -w 50 	100	SNV + INDEL	0.05		20	MSIsensor-pro	MSIsensor-pro (0.1)	 -d bwamem2.homopolymers_micosatillites.list	0.1	Sequenza	 -w 50	scarHRD		42	SigProfilerExtractor	"minimum_signatures=5	 maximum_signatues_25	 cosmic_version=3.2	 reference_genome='GRCh37'"	3.2	 - 	 _	 -
+10	10	hg19	Bowtie2	Mutect2		0.05		10	VEP					HaplotypeCaller		0.05		10	VEP	Sequenza		5	SNV + INDEL	0.05		10	MANTIS	MANTIS (0.4)	-mrq 25.0 -mlq 30.0 -mlc 30 -mrr 3	0.4	Sequenza		scarHRD		42	SigProfilerExtractor			arcasHLA		-
+6	6	hg19	DRAGEN	DRAGEN	"--enable-sort=true
+--enable-duplicate-marking=false
+--umi-enable=true
+--umi-source=""qname""
+--umi-library-type=""nonrandom-duplex""
+--tumor-normal-has-umi=""both""
+--umi-min-supporting-reads=1
+--vc-systematic-noise WGS_hg19_v2.0.0_systematic_noise.snv.bed.gz
+--vc-systematic-noise-method='max'
+--vc-target-vaf=0.03
+--vc-excluded-regions-bed ""$ALU_BED""
+--vc-callability-tumor-thresh=50"	0.05		15	VEP	DRAGEN	"--sv-systematic-noise WGS_hg19_v3.0.0_systematic_noise.sv.bedpe.gz \
+--enable-variant-deduplication=true \"		hg19	DRAGEN v4.3.6	"    --vc-emit-ref-confidence GVCF
+    --vc-enable-vcf-output true
+    --vc-enable-roh true
+    --vc-enable-baf true"	no hard threshold	"""--vc-min-base-quality 10"" (default)	"	"""--vc-min-coverage 10"" (default)"	Illumina Emedgene v37.0 	DRAGEN	"--cnv-use-somatic-vc-baf=true
+--cnv-enable-gcbias-correction=true"	50	SNV + INDEL	0.05	--	10	DRAGEN	DRAGEN (0.1)	"    --msi-command=tumor-normal
+    --msi-coverage-threshold=40
+    --msi-distance-threshold=0.1
+    --msi-microsatellites-file=""WGS_v1.0.0_hg19_microsatellites.list"""	0.1	DRAGEN	--	DRAGEN	--	42	SigProfilerAssigment 0.2.3	"input_type=""vcf""	
+context_type=""96""	
+collapse_to_SBS96=True	
+cosmic_version=3.4	
+exome=False	
+genome_build=""GRCh37""	
+signature_database=None	
+exclude_signature_subgroups=None	
+export_probabilities=True	
+export_probabilities_per_mutation=False	
+make_plots=True	
+sample_reconstruction_plots=""both""	"	COSMIC v3.4	DRAGEN	--	--
+13	13	hg19	DRAGEN	DRAGEN						DRAGEN			hg19							Sequenza							DRAGEN	DRAGEN ()			Sequenza					SigProfilerExtractor					
+14	14																										MSIsensor-pro				Sequenza		scarHRD								
+25	25	GRCh38	"DRAGEN	 v4.3.16 / bwa-mem2	 v2.2.1 (FFPE)"	strelka-2.9.10	maxIndelSize = 49 depthFilterMultiple = 3.0 snvMaxFilteredBasecallFrac = 0.4 snvMaxSpanningDeletionFrac = 0.75 indelMaxWindowFilteredBasecallFrac = 0.3 ssnvPrior = 0.0001 sindelPrior = 0.000001 ssnvNoise  = 0.0000000005 sindelNoiseFactor = 2.2 ssnvNoiseStrandBiasFrac = 0.0 minTier1Mapq = 20 minTier2Mapq = 0 ssnvQuality_LowerBound = 15 sindelQuality_LowerBound = 40 ssnvContamTolerance = 0.15 indelContamTolerance = 0.15 isWriteRealignedBam = 0 	0.05		15 - 20	VEP	Manta			GRCh38	"Illumina DRAGEN	 v4.1.23"					VEP	clinCNV							MSIsensor-pro	"""-b 12"""			ClinCNV		scarHRD								
